@@ -1,0 +1,1996 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>张雅倩｜求职作品集（预览版）</title>
+<style>
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.85 var(--sans);overflow-x:hidden}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+header{border-bottom:0.5px solid var(--line);background:var(--bg);position:sticky;top:env(safe-area-inset-top,0px);z-index:5}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding-top:12px;padding-bottom:0}
+.brand{font:600 19px var(--serif);text-decoration:none;padding-bottom:12px}
+.brand small{font:11px var(--sans);letter-spacing:.2em;color:var(--mute);margin-left:8px}
+nav{display:flex;gap:clamp(12px,3vw,34px)}
+nav a{text-decoration:none;font-size:15px;padding:0 0 12px;border-bottom:0.5px solid transparent;color:var(--mute)}
+nav a[aria-current=page]{color:var(--ink);border-color:var(--ink)}
+.page{display:none;padding:56px 0 24px}.page.on{display:block}
+.eyebrow{font:12px var(--sans);letter-spacing:.22em;color:var(--acc);text-transform:uppercase}
+h1,h2,h3{font-family:var(--serif);font-weight:700;line-height:1.3;margin:0}
+h1{font-size:clamp(38px,8vw,72px);margin:14px 0 20px}
+h2{font-size:clamp(26px,4.5vw,38px);margin:0 0 12px}
+h3{font-size:20px}
+.lead{max-width:640px;color:var(--mute);font-size:17px}
+hr{border:0;border-top:0.5px solid var(--line);margin:48px 0}
+.btn{display:inline-block;border:0.5px solid var(--ink);padding:10px 24px;border-radius:999px;text-decoration:none;font-size:15px;margin:6px 10px 6px 0;cursor:pointer;background:none;color:var(--ink);font-family:inherit}
+.btn.fill{background:var(--ink);color:var(--bg)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
+.chip{border:0.5px solid var(--line);border-radius:999px;padding:4px 14px;font-size:14px;background:none;color:var(--ink);cursor:pointer;font-family:inherit}
+.tag{border:0.5px solid var(--line);background:var(--card);padding:4px 12px;font-size:14px;border-radius:3px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.card{border:0.5px solid var(--line);background:var(--card);padding:0;display:flex;flex-direction:column}
+.cover{padding:28px 24px;border-bottom:0.5px solid var(--line);min-height:150px;display:flex;flex-direction:column;justify-content:space-between;background:linear-gradient(135deg,var(--card),var(--bg))}
+.cover b{font:700 26px/1.35 var(--serif)}
+.cover i{font:normal 11px var(--sans);letter-spacing:.2em;color:var(--acc)}
+.card .body{padding:20px 24px 24px}
+.card p{margin:8px 0}
+.lab{color:var(--acc);font-weight:600}
+.flow{display:flex;flex-wrap:wrap;gap:8px;align-items:stretch;margin:16px 0}
+.flow span{border:0.5px solid var(--line);background:var(--card);padding:8px 14px;font-size:14px}
+.flow em{align-self:center;color:var(--acc);font-style:normal}
+.note{font-size:13px;color:var(--mute)}
+.row{display:grid;grid-template-columns:260px 1fr;gap:32px;padding:32px 0;border-top:0.5px solid var(--line)}
+.row .l{font-size:14px;color:var(--mute)}
+.row .l b{display:block;font:700 22px var(--serif);color:var(--ink);margin-bottom:6px}
+.item{margin-bottom:26px}
+.item h3 .n{font:600 12px var(--sans);color:var(--acc);letter-spacing:.1em;margin-right:10px}
+.toc{display:flex;flex-wrap:wrap;gap:10px}
+.sec{padding:40px 0;border-top:0.5px solid var(--line)}
+.sec .eyebrow{display:block;margin-bottom:6px}
+.sub{border-left:0.5px solid var(--acc);padding:2px 0 2px 18px;margin:18px 0}
+.cta{margin-top:64px;border-top:0.5px solid var(--ink);padding:36px 0 48px}
+.cta h2{margin-bottom:6px}
+footer{border-top:0.5px solid var(--line);padding:20px 0;font-size:13px;color:var(--mute)}
+.ph{border:0.5px dashed var(--line);padding:14px 18px;color:var(--mute);font-size:14px;margin:12px 0}
+#p-home{padding-top:36px}.hero{display:grid;grid-template-columns:1fr 220px;gap:48px;align-items:start}.hero h1{font-size:clamp(36px,5vw,52px);line-height:1.2;margin:0 0 14px}.hero .lead{font-size:16px;margin:0 0 16px}.hero .jd{margin:18px 0 20px;font-size:15px}.hero .chips{margin:0 0 24px;flex-wrap:nowrap}.photo{aspect-ratio:3/4;border:0.5px solid var(--line);background:transparent;display:flex;align-items:center;justify-content:center;text-align:center;color:var(--mute);font-size:13px;line-height:1.7;padding:16px}
+.exp{display:grid;grid-template-columns:210px 1fr;gap:32px;align-items:start;padding:32px 0;border-top:0.5px solid var(--line)}
+.exp .l{font-size:14px;color:var(--mute);line-height:1.8}.exp .l b{display:block;font:700 18px/1.5 var(--serif);color:var(--ink);margin-bottom:6px}
+.exp .g{padding-bottom:26px;margin-bottom:26px;border-bottom:0.5px solid var(--line)}.exp .g:last-child{border:0;margin:0;padding:0}
+.exp h3 .n{font:600 12px var(--sans);color:var(--acc);letter-spacing:.1em;margin-right:10px}
+.exp h4{font:600 14px var(--sans);margin:18px 0 10px;color:var(--mute)}
+.chain{display:grid;grid-template-columns:repeat(5,1fr);gap:10px}
+.chain div{border-top:0.5px solid var(--acc);background:var(--card);padding:10px 12px 12px;font-size:13px;color:var(--mute);line-height:1.6}
+.chain b{display:block;font:700 15px var(--serif);color:var(--ink);margin-bottom:4px}.chain i{font:normal 11px var(--sans);color:var(--acc);letter-spacing:.1em}
+.res p{margin:2px 0}
+.exp.s{padding:22px 0}.exp.s .l b{font-size:17px;margin:0}
+.exp .tl{margin-top:8px;font-size:14px;color:var(--mute)}
+.subh{margin-top:56px}.subh h2{font-size:clamp(22px,3.5vw,30px)}
+.out{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 4px}.out span{border:0.5px solid var(--line);border-radius:999px;padding:3px 12px;font-size:14px}.sm{font-size:12px;color:var(--mute);margin:14px 0 8px}
+.feat{display:grid;grid-template-columns:3fr 2fr;gap:28px;margin-top:22px;align-items:stretch}
+.feat .main{display:flex;flex-direction:column;justify-content:space-between;gap:28px;padding:32px;border:0.5px solid var(--line);border-top:0.5px solid var(--acc);background:var(--card);text-decoration:none;color:var(--ink)}
+.feat .big{font:700 clamp(44px,7vw,68px)/1 var(--serif);color:var(--acc)}
+.more{color:var(--acc);font-size:15px;text-decoration:none}
+.sub2{padding:8px 0 0 4px}
+.types{margin:0}.types div{display:grid;grid-template-columns:5.5em 1fr;gap:12px;border-top:0.5px solid var(--line);padding:10px 0}.types div:last-child{border-bottom:0.5px solid var(--line)}
+.types dt{font:600 16px var(--serif)}.types dd{margin:0;color:var(--mute);font-size:14px}
+.browse{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 24px;margin-top:28px;font-size:15px}
+.browse .bl{font-size:13px;color:var(--mute);letter-spacing:.1em}
+.browse a{text-decoration:none;border-bottom:0.5px solid var(--line);padding-bottom:1px}.browse a:hover{border-color:var(--acc);color:var(--acc)}
+.browse .all{color:var(--acc);border:0;margin-left:auto}
+.n2{flex:none;min-width:2.2em;font:600 12px var(--sans);color:var(--acc);letter-spacing:.04em}
+.hn{display:flex;gap:8px;align-items:baseline}.exp .l b.hn{display:flex}.exp .l b .n2{font-weight:600}
+.ct{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start;margin-top:12px}
+.ct .r{border-left:0.5px solid var(--line);padding-left:40px}
+.ct .cr{padding:18px 0;border-bottom:0.5px solid var(--line)}.ct .cr:first-child{padding-top:0}.ct .cr:last-child{border:0}
+.ct .cr>span{display:block;font-size:13px;color:var(--mute);margin-bottom:2px}
+.ct .cr a{font:600 22px/1.4 var(--serif);text-decoration:none;overflow-wrap:anywhere}
+.pcs{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:22px}
+.pc{position:relative;display:flex;flex-direction:column;border:0.5px solid var(--line);background:var(--card)}
+.pc:hover{border-color:var(--acc)}
+.pc{min-width:0}.pcv{width:100%;aspect-ratio:3/1;min-height:140px;padding:22px 24px;border-bottom:0.5px solid var(--line);display:flex;flex-direction:column;justify-content:flex-end;gap:6px;background:linear-gradient(135deg,var(--card),var(--bg))}
+.pcv svg{position:absolute;top:18px;right:20px;width:40px;height:40px;color:var(--acc)}
+.pcv .k{font-size:12px;color:var(--mute);letter-spacing:.08em}
+.pcv h3{font-size:clamp(22px,2.6vw,26px);margin:0}.pcv h3 a{text-decoration:none}.pc{position:relative}.pc h3 a::after{content:"";position:absolute;left:-1px;top:-1px;right:-1px;bottom:-1px}
+.pcb{padding:20px 24px 24px;display:flex;flex-direction:column;gap:12px;flex:1}
+.pcb p{margin:0}.pcb .ln{font-size:14px;color:var(--mute);line-height:1.9}.pcb .ln em{font-style:normal;color:var(--acc)}
+.pcb .sm2{font-size:15px;line-height:1.8}.pcb .sm2 strong{font-weight:700}
+.pcb .in{position:relative;z-index:2;font-size:13px;color:var(--mute);margin-left:4px}
+.pcb .go{margin-top:auto;padding-top:6px;color:var(--acc);font-size:15px}
+.photo{position:relative;background:var(--bg)}.photo::after{content:"";position:absolute;inset:9px -9px -9px 9px;border:0.5px solid var(--line);z-index:-1}
+.ct .cr .lb{display:flex;align-items:center;gap:8px}.ct .cr .lb svg{width:18px;height:18px;flex:none;color:var(--acc)}
+.wxr{display:flex;align-items:center;flex-wrap:wrap;gap:12px}.wx{font:600 22px/1.4 var(--serif);user-select:all;-webkit-user-select:all}
+.cp{border:0.5px solid var(--ink);background:none;color:var(--ink);border-radius:999px;padding:3px 16px;font:14px var(--sans);cursor:pointer}
+@media (max-width:760px){.pcs{grid-template-columns:1fr}.ct{grid-template-columns:1fr;gap:28px}.ct .r{border-left:0;border-top:0.5px solid var(--line);padding:24px 0 0}.feat{grid-template-columns:1fr;gap:24px}.feat .main{padding:24px}.browse .all{margin-left:0}.exp{grid-template-columns:1fr;gap:14px;padding:24px 0}.chain{grid-template-columns:1fr}.chain div{border-top:0;border-left:0.5px solid var(--acc)}.hero{grid-template-columns:1fr;gap:28px}.hero .chips{flex-wrap:wrap}.photo{max-width:200px}.grid2,.row{grid-template-columns:1fr;gap:16px}.wrap{padding:0 18px}.page{padding-top:36px}.brand small{display:none}nav a{font-size:14px}.row{padding:24px 0}}
+
+/* Design system: Radix UI Colors, Sand + Tomato */
+:root{
+ --sand-1:#fdfdfc;--sand-2:#f9f8f6;--sand-3:#f1efec;--sand-4:#e9e6e1;
+ --sand-5:#e1ddd8;--sand-6:#d8d3cd;--sand-7:#cbc6bf;--sand-8:#b9b3aa;
+ --sand-9:#8d8980;--sand-10:#817d75;--sand-11:#6f6d66;--sand-12:#1d1c1a;
+ --tomato-3:#fff0ed;--tomato-6:#fac7be;--tomato-9:#e54d2e;--tomato-11:#d13415;
+ --bg:var(--sand-1);--ink:var(--sand-12);--mute:var(--sand-11);
+ --line:var(--sand-6);--card:var(--sand-2);--acc:var(--tomato-11);
+ color-scheme:light;
+}
+body{font-size:16px;color:var(--ink);background:var(--bg)}
+h1{font-size:48px!important}
+h2{font-size:24px!important}
+h3,.cover b,.chain b,.types dt{font-size:16px!important}
+h4{font-size:12px!important}
+.lead,.hero .lead,.hero .jd,.row,.exp,.card p,.pcb .sm2,.chain div,.flow span,.lab{font-size:16px}
+.eyebrow,.note,.sm,.tl,.tag,.chip,nav a,.btn,.out span,.row .l,.exp .l,
+.brand small,.cover i,.pcv .k,.pcb .ln,.pcb .in,.pcb .go,.browse,.browse .bl,
+.ct .cr>span,footer,.cp{font-size:12px!important}
+.brand{font-size:16px}
+.page{padding-top:48px}
+.wrap{max-width:1120px}
+.sec{padding:32px 0}
+.exp,.row{padding:28px 0}
+.btn,.chip,.tag,.out span,.flow span,.cp,.card,.pc,.photo,.cover,.pcv,.pcb,.feat .main{
+ border-radius:2px
+}
+.sub{border-left:0;padding-left:0}
+.chain div{border-top:0;border:0.5px solid var(--line)}
+.feat .main{border-top:0.5px solid var(--line)}
+.pcv{position:relative}
+.photo::after{inset:6px -6px -6px 6px}
+nav a[aria-current=page]{border-bottom-width:0.5px}
+a:focus-visible,button:focus-visible{outline:1px solid var(--acc);outline-offset:3px}
+@media (max-width:760px){
+ h2{font-size:24px!important}
+ .page{padding-top:32px}
+ .wrap{padding-left:18px;padding-right:18px}
+ .exp,.row{padding:22px 0}
+}
+
+
+/* Content gallery */
+.work-gallery h1 { font-size: clamp(32px, 6vw, 48px) !important; margin: 0 0 8px; }
+.work-gallery > .lead { margin: 0 0 28px; }
+.work-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+.work-tile {
+  position: relative;
+  display: grid;
+  grid-template-rows: auto 1fr;
+  border: 1px solid #e2ded8;
+  border-radius: 18px;
+  overflow: hidden;
+  background: #fff;
+  box-shadow: 0 8px 20px rgb(38 35 29 / 5%);
+}
+.work-cover { position: relative; overflow: hidden; aspect-ratio: 3 / 4; background: #f1efec; }
+.work-cover img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.work-tile:nth-child(4) img, .work-tile:nth-child(5) img { object-position: center top; }
+.work-details { display: grid; grid-template-rows: auto 1fr auto; padding: 20px 22px 16px; }
+.work-details h3 { font-size: 20px !important; line-height: 1.45; overflow-wrap: anywhere; }
+.work-details p { color: var(--mute); margin: 5px 0 12px; }
+.work-details a {
+  justify-self: start;
+  display: inline-flex;
+  align-items: center;
+  gap: .35em;
+  min-height: 44px;
+  color: #8c452c;
+  font-weight: 650;
+  text-underline-offset: .22em;
+}
+.work-details a:hover { color: #57291a; }
+.work-details a:focus-visible { outline: 2px solid #8c452c; }
+.work-details a::after { content: ""; position: absolute; inset: 0; border-radius: 18px; }
+.work-tile:focus-within { outline: 2px solid #8c452c; outline-offset: 3px; }
+#nav { flex-wrap: wrap; }
+@media (max-width: 780px) {
+  .work-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+}
+@media (max-width: 460px) {
+  .work-details { padding: 12px 12px 8px; }
+  .work-details h3 { font-size: 16px !important; }
+  .work-details p, .work-details a { font-size: 14px; }
+}
+
+
+.work-gallery h1 { margin-bottom: 26px; }
+.work-groups { max-width: 754px; }
+.work-group + .work-group {
+  border-top: 1px solid var(--line);
+  margin-top: 30px;
+  padding-top: 25px;
+}
+.work-group h2 { margin-bottom: 12px; }
+.work-group .work-grid { grid-template-columns: repeat(3, minmax(0, 240px)); gap: 16px; }
+.work-tile { border-radius: 12px; box-shadow: 0 3px 12px rgb(38 35 29 / 4%); }
+.work-details { padding: 12px 14px 6px; }
+.work-details h3 { font-size: 16px !important; }
+.work-details p { margin: 4px 0; font-size: 13px; }
+.work-details a { font-size: 14px; }
+.work-details a::after { border-radius: 12px; }
+.work-tile--video .work-cover::after {
+  content: "";
+  position: absolute;
+  right: 10px;
+  bottom: 10px;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: rgb(0 0 0 / 72%);
+}
+.work-tile--video .work-cover::before {
+  content: "";
+  position: absolute;
+  z-index: 1;
+  right: 19px;
+  bottom: 19px;
+  width: 10px;
+  height: 12px;
+  background: white;
+  clip-path: polygon(0 0, 100% 50%, 0 100%);
+  pointer-events: none;
+}
+.work-details a::after { z-index: 2; }
+@media (max-width: 780px) {
+  .work-group .work-grid { grid-template-columns: repeat(2, minmax(0, 240px)); }
+}
+@media (max-width: 460px) {
+  .work-group .work-grid { gap: 12px; }
+  .work-details { padding-inline: 10px; }
+  .work-details h3 { font-size: 15px !important; }
+}
+
+
+.skills-map {
+  --skills-accent: #8a492e;
+  --skills-muted: #5c554d;
+  --skills-surface: #f5f1eb;
+  border-top: 1px solid var(--line);
+  margin-top: 42px;
+  padding-top: 30px;
+}
+.skills-map h2 { font-size: clamp(25px, 4vw, 34px) !important; scroll-margin-top: 78px; }
+.skills-map h3 { color: var(--skills-muted); font-size: 15px !important; margin: 19px 0 12px; }
+.skill-cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+.skill-card {
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  min-width: 0;
+  padding: 20px 20px 12px;
+  border: 1px solid #ddd5cb;
+  border-radius: 14px;
+  background: white;
+  box-shadow: 0 5px 16px #29272309;
+  transition: transform 180ms ease;
+}
+.skill-card:nth-child(2) { background: #f8f4ed; }
+.skill-card h4 { margin: 0; font: 700 19px/1.45 var(--sans); font-size: 19px !important; color: var(--ink); }
+.skill-card ul, .skill-details ul { padding-left: 1.1em; margin: 12px 0; color: var(--skills-muted); font-size: 14px; }
+.skill-card li::marker, .skill-details li::marker { color: var(--skills-accent); }
+.skill-card a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  min-height: 44px;
+  border-top: 1px solid #e6ded4;
+  text-decoration: none;
+  color: var(--skills-accent);
+  font-size: 14px;
+  font-weight: 650;
+}
+.skill-card a:hover { text-decoration: underline; text-underline-offset: 4px; }
+.skill-card a span { transition: transform 180ms ease; }
+@media (hover: hover) {
+  .skill-card:hover { transform: translateY(-3px); }
+  .skill-card a:hover span { transform: translate(2px, -2px); }
+}
+.skill-support { display: grid; gap: 8px; }
+.skill-details { border: 1px solid #e3dbd0; border-radius: 10px; background: var(--skills-surface); }
+.skill-details summary {
+  display: grid;
+  grid-template-columns: minmax(10rem, 1fr) minmax(0, 3fr) 1em;
+  align-items: center;
+  gap: 12px;
+  min-height: 48px;
+  padding: 8px 14px;
+  cursor: pointer;
+  list-style: none;
+}
+.skill-details summary::-webkit-details-marker { display: none; }
+.skill-details summary::after {
+  content: "";
+  inline-size: 8px;
+  block-size: 8px;
+  border-inline-end: 2px solid var(--skills-accent);
+  border-block-end: 2px solid var(--skills-accent);
+  transform: translateY(-2px) rotate(45deg);
+  justify-self: center;
+}
+.skill-details[open] summary::after { transform: translateY(2px) rotate(225deg); }
+.skill-details summary:focus-visible { outline: 2px solid var(--skills-accent); outline-offset: 2px; border-radius: 10px; }
+.skill-details summary:hover { background: #eee7de; border-radius: 10px; }
+.skill-details-title { font-weight: 700; }
+.skill-details-summary { font-size: 14px; color: var(--skills-muted); }
+.skill-details ul {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 4px 20px;
+  padding: 11px 17px 13px 33px;
+  margin: 0;
+  border-top: 1px solid #e3dbd0;
+}
+.skill-details[open] ul { animation: skill-open 180ms ease-out both; }
+@keyframes skill-open {
+  from { opacity: 0; transform: translateY(-3px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@media (max-width: 700px) {
+  .skill-cards, .skill-details ul { grid-template-columns: minmax(0, 1fr); }
+  .skill-details summary { grid-template-columns: minmax(0, 1fr) 1em; gap: 0 12px; }
+  .skill-details-summary { grid-column: 1; }
+  .skill-details summary::after { grid-column: 2; grid-row: 1 / span 2; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .skill-card, .skill-card a span { transition: none; }
+  .skill-card:hover, .skill-card a:hover span { transform: none; }
+  .skill-details[open] ul { animation: none; }
+}
+
+
+.interactive-portfolio { margin-bottom: 32px; }
+.interactive-portfolio-frame {
+  display: block;
+  width: 100%;
+  height: 78vh;
+  height: 78dvh;
+  min-height: 430px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--card);
+}
+.interactive-portfolio-frame:focus-visible { outline: 2px solid var(--acc); outline-offset: 3px; }
+
+.portfolio-jump { margin:0 0 8px; }
+.interactive-portfolio-frame { scroll-margin-top:84px; }
+</style>
+<style id="portfolio-polish">
+#p-home > .hero { align-items:center; gap:clamp(24px,6vw,80px); }
+#p-home > .hero h1 { font-size:clamp(44px,7vw,74px); line-height:1.08; margin-bottom:18px; }
+#p-home > .hero .lead { max-width:31em; line-height:1.8; }
+#p-home > .hero .photo { border:0; background:transparent; max-width:240px; justify-self:end; }
+#p-home > .hero .photo::after { display:none; }
+#p-home > .hero .photo img { height:auto !important; }
+#p-home > .hero .chips { margin-block:16px; }
+#p-home .pcs .pc { border-width:1px 0 0; background:transparent; }
+#p-home .pcs .pcv { min-height:0; aspect-ratio:auto; padding:20px 44px 14px 0; background:none; border:0; }
+#p-home .pcs .pcv svg { width:26px; height:26px; top:20px; right:0; }
+#p-home .pcs .pcb { padding:0 0 18px; }
+#p-home .pcs .pcb .go { align-self:flex-start; position:relative; z-index:2; }
+#p-works .work-groups { max-width:none; }
+#p-works .work-group .work-grid { grid-template-columns:repeat(3,minmax(0,1fr)); gap:clamp(12px,2.2vw,24px); }
+#p-works .work-tile { box-shadow:none; }
+#p-works .work-details :is(h3,h4) { font-size:clamp(15px,1.6vw,18px) !important; line-height:1.45; margin:0; overflow-wrap:anywhere; }
+#p-works .work-details p { line-height:1.5; }
+#p-works .work-cover:is(a) { z-index:3; }
+#p-works a.work-cover:focus-visible { outline-offset:-4px; }
+:focus-visible { outline:2px solid var(--acc); outline-offset:4px; }
+#home-work,#home-exp,#home-skills,#ch-community,#ch-event { scroll-margin-top:110px; }
+@media(max-width:760px) {
+ #p-home > .hero .photo { max-width:148px; justify-self:start; }
+ #p-works .work-group .work-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+}
+@media(max-width:420px) {
+ #p-works .work-group .work-grid { grid-template-columns:minmax(0,1fr); }
+ #p-works .work-cover { max-height:420px; }
+ #p-works .work-details { padding:14px; }
+}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<a class="brand" href="#home">张雅倩<small>PORTFOLIO ｜ PREVIEW</small></a>
+<nav id="nav" aria-label="主导航">
+<a href="#home" data-p="home">首页</a><a href="#experience" data-p="experience">工作经历</a><a href="#capabilities" data-p="capabilities">能力展板</a><a href="#portfolio" data-p="portfolio">作品集</a><a href="#works" data-p="works">内容作品</a><a href="#contact" data-p="contact">联系</a>
+</nav></div></header>
+
+<main class="wrap">
+<!-- 首页 -->
+<section class="page on" id="p-home" data-cta>
+<style id="home-visual-projects">
+#p-home .home-profile{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:20px;padding:clamp(20px,4vw,48px) 0}
+.home-profile h1{font-size:clamp(40px,7vw,72px);line-height:1.08;margin:0 0 12px}
+.home-profile p{margin:0;color:var(--mute)}
+.home-profile img{width:clamp(72px,12vw,144px);height:auto;display:block}
+.home-projects{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:12px;margin:15px 0 26px}
+.home-project{display:grid;position:relative;isolation:isolate;align-items:end;color:white;min-height:210px;text-decoration:none;overflow:hidden;background:#17362d}
+.home-project:first-child{grid-row:span 2}
+.home-project img,.home-project::after{position:absolute;inset:0;width:100%;height:100%;z-index:-1}
+.home-project img{object-fit:cover;object-position:center 56%;z-index:-2}
+.home-project:first-child img{object-view-box:inset(0 0 50% 0);object-position:center}
+.home-project::after{content:"";background:linear-gradient(0deg,rgba(7,24,19,.94),transparent 74%)}
+.home-project>div{padding:clamp(13px,2.3vw,26px)}
+.home-project h3{font-size:clamp(21px,3vw,36px);line-height:1.2;color:white;margin:0}
+.home-project span{display:block;color:white;font-size:14px;margin-top:4px}
+.home-project:focus-visible{outline-offset:-5px}
+.home-project-links{display:flex;gap:10px 22px;flex-wrap:wrap;margin-bottom:28px}
+@media(max-width:640px){.home-projects{grid-template-columns:minmax(0,1fr)}.home-project:first-child{grid-row:auto;min-height:270px}.home-project{min-height:190px}}
+</style>
+<div class="home-profile"><div><h1>张雅倩</h1><p>社区营销 · 私域运营 · 活动策划</p><p>上海 ｜ 品牌市场／品牌专员 ｜ SAE／客户执行</p></div><img src="portfolio-portrait-transparent.png" alt="张雅倩的证件照" width="1086" height="1448"></div>
+<h2 id="home-work">精选项目与作品</h2>
+<div class="home-projects">
+<a class="home-project" href="#portfolio-runfu"><img src="xhs-runfu-cover.png" alt="" width="1080" height="1440"><div><h3>润府社区营销</h3><span>从业主咨询到销售跟进 · 项目成交额 300 万+</span></div></a>
+<a class="home-project" href="#spring"><img src="assets/c78807c6e2d83cdab453e488.jpg" alt="" loading="lazy"><div><h3>邻里见面会</h3><span>活动策划与现场记录</span></div></a>
+<a class="home-project" href="#spring-parenting"><img src="parenting-kitchen.jpg" alt="" loading="lazy"><div><h3>亲子职业体验</h3><span>活动招募与现场执行</span></div></a>
+</div>
+<nav class="home-project-links" aria-label="更多作品"><a href="#capabilities">能力展板</a><a href="#works">内容作品</a><a href="#portfolio">完整作品集</a></nav>
+<style id="home-experience-timeline">
+#p-home .exp.experience-item{position:relative;display:grid;grid-template-columns:minmax(0,1fr);gap:14px;margin-left:7px;padding:0 0 clamp(30px,5vw,56px) clamp(19px,4vw,38px);border:0;border-left:1px solid var(--line)}
+#p-home .experience-item::before{content:"";position:absolute;top:12px;left:-7px;width:13px;height:13px;border:1px solid var(--acc);border-radius:50%;background:var(--bg)}
+#p-home .experience-item:first-of-type{margin-top:24px}
+#p-home .experience-item:last-of-type{padding-bottom:14px}
+#p-home .experience-item>.l{font-size:14px;line-height:1.55}
+#p-home .experience-item>.l b.hn{display:block;margin:0 0 5px;font-family:var(--serif);font-size:clamp(22px,3vw,34px);line-height:1.25;color:var(--ink);overflow-wrap:anywhere}
+#p-home .experience-item>.l:has(b.hn){display:flex;flex-direction:column}
+#p-home .experience-item>.l b.hn{order:-1}
+#p-home .experience-item>.l br{display:none}
+#p-home .experience-item>div:last-child{min-width:0}
+</style>
+<div id="home-exp" style="height:1px"></div><hr>
+<span class="eyebrow">02 / Experience</span><h2 style="margin-top:8px">工作经历</h2>
+<div class="exp experience-item"><div class="l"><b class="hn"><span>Macioplus 玛格精品定制（上海德莱纳家居有限公司）</span></b><div>新媒体运营 ｜ 高端定制家居 <span aria-hidden="true">·</span> 2024.11–2026.09 ｜ 上海</div></div><div>
+<div class="g"><h3>品牌营销与内容运营</h3><p>独立运营品牌小红书，结合楼盘特点策划选题、创作图文并发布。负责微信视频号内容运营与直播策划执行，承接线上咨询。</p><div class="chips"><span class="tag">小红书运营</span><span class="tag">图文策划</span><span class="tag">视频号直播</span></div></div>
+<div class="g"><h3>楼盘社区营销与私域转化</h3><p>独立推进多个楼盘项目，统筹社区推广与社群运营。通过问卷和沟通识别业主需求，以直播答疑、活动邀约推进意向培育，并衔接销售跟进。</p>
+<h4>楼盘项目营销链路</h4>
+<div class="chain"><div><b>公域触达</b>内容推广、社区宣传</div><div><b>私域承接</b>楼盘社群承接</div><div><b>意向识别</b>问卷与需求沟通</div><div><b>意向培育</b>直播答疑、线下体验</div><div><b>销售转化</b>销售跟进、团购成交</div></div>
+<h4>项目成果</h4><div class="res"><p>润府项目成交额 300 万+ ｜ 目标 200 万 ｜ 达成率 150%+</p><p>中环桃源里 230 万+ ｜ 大华紫悦府 185 万+</p></div>
+<p style="margin-top:14px"><a href="#portfolio-runfu">查看润府案例 →</a></p></div>
+<div class="g"><h3>活动策划与项目统筹</h3><p>策划并推进邻里互动、咖啡厅主题活动、节日营销及开工仪式，负责方案、物料、场地和现场组织，协调供应商与内部团队推进交付。</p><div class="chips"><span class="tag">活动策划</span><span class="tag">供应商协调</span><span class="tag">现场交付</span></div></div>
+</div></div>
+<div class="exp experience-item"><div class="l"><b class="hn"><span>上海童创森邻旅游咨询服务有限公司</span></b><div>2024.04–2024.11 <span aria-hidden="true">·</span> 亲子活动策划</div></div><div><h3 style="font-size:22px;margin-bottom:22px">亲子活动策划与交付</h3>
+<div class="g"><h3 style="font-size:17px">活动产品策划与体验设计</h3><p>面向亲子家庭策划户外研学、主题营地等活动，负责主题定位、参与流程与环节脚本设计，输出可复用的执行流程。</p><div class="chips"><span class="tag">主题定位</span><span class="tag">体验流程设计</span><span class="tag">活动脚本</span></div></div>
+<div class="g"><h3 style="font-size:17px">项目统筹与现场交付</h3><p>统筹活动筹备、人员与物料调度，负责现场流程把控和突发情况处置，跟进项目交付。</p><div class="chips"><span class="tag">筹备统筹</span><span class="tag">现场执行</span><span class="tag">应急处理</span></div><p class="sm">活动规模</p><div class="out"><span>单场 50–100 人</span></div></div>
+<div class="g"><h3 style="font-size:17px">活动推广与私域招募</h3><p>负责小红书和公众号选题、文案撰写与图文发布，制作活动宣传物料，通过私域触达目标家庭，承接咨询与报名。</p><div class="chips"><span class="tag">公众号内容运营</span><span class="tag">活动宣传物料</span><span class="tag">私域招募转化</span></div></div>
+</div></div>
+<div class="exp experience-item"><div class="l"><b class="hn"><span>今日头条</span></b><div>2020.03–2020.07 <span aria-hidden="true">·</span> 社群运营 ｜ 线上实习（字节跳动）</div></div><div><h3 style="font-size:22px;margin-bottom:22px">内容创作者培养</h3>
+<div class="g"><h3 style="font-size:17px">创作者项目运营</h3><p>参与「头条之星校园计划」「寻找最美劳动者」等专项，面向校园及职业垂类创作者，协助搭建培养流程并推进项目实施。</p><p class="sm">团队项目成果（内部统计口径）</p><div class="out"><span>话题曝光 2.4–4.9 亿</span><span>内容阅读 1.77–3.4 亿</span><span>触达创作者 7,800–20,500 人</span></div></div>
+<div class="g"><h3 style="font-size:17px">内容运营与账号实践</h3><p>参与创作激励策略制定，负责选题指导与内容分发协调。独立运营个人头条账号，完成选题策划与内容发布。</p><p class="sm">个人账号成果</p><div class="out"><span>首月涨粉 2,300+</span><span>累计获赞破万</span><span>单篇最高阅读 2 万</span></div></div>
+<div class="g"><h3 style="font-size:17px">创作者社群运营</h3><p>梳理社群运营流程，设置创作任务、设计调研问卷并汇总反馈，跟进创作者诉求及处理结果。</p><p class="sm">所负责社群成果</p><div class="out"><span>社群日活 300+</span><span>累计跟进并解决创作者诉求 1,000+</span></div></div>
+</div></div>
+
+<section class="skills-map" aria-labelledby="home-skills">
+  <h2 id="home-skills">工作技能</h2>
+  <h3 id="skill-core">核心能力</h3>
+  <div class="skill-cards" aria-labelledby="skill-core">
+  <article class="skill-card">
+    <h4>品牌内容运营</h4>
+    <ul><li>选题与图文策划</li><li>小红书账号搭建</li><li>视频号运营与直播</li></ul>
+    <a href="#works">查看内容作品 <span aria-hidden="true">↗</span></a>
+  </article>
+  <article class="skill-card">
+    <h4>社区营销与私域</h4>
+    <ul><li>社区触达</li><li>社群运营</li><li>需求整理与销售交接</li></ul>
+    <a href="#portfolio-runfu">查看润府案例 <span aria-hidden="true">↗</span></a>
+  </article>
+  <article class="skill-card">
+    <h4>活动策划与交付</h4>
+    <ul><li>活动主题与方案</li><li>体验流程设计</li><li>现场执行与统筹</li></ul>
+    <a href="#portfolio-parenting">查看亲子活动案例 <span aria-hidden="true">↗</span></a>
+  </article>
+  </div>
+  <h3 id="skill-support">支撑能力</h3>
+  <div class="skill-support" aria-labelledby="skill-support">
+  <details class="skill-details">
+    <summary><span class="skill-details-title">数据分析与复盘</span>
+      <span class="skill-details-summary">Excel 数据整理、转化链路复盘</span></summary>
+    <ul><li>Excel 数据整理与统计</li><li>VLOOKUP 跨表匹配</li><li>内容表现与社群活跃分析</li><li>转化链路复盘</li></ul>
+  </details>
+  <details class="skill-details">
+    <summary><span class="skill-details-title">视觉与物料</span>
+      <span class="skill-details-summary">社媒图文、活动海报、线下物料</span></summary>
+    <ul><li>社媒图文版式设计</li><li>尺寸与布局信息可视化</li><li>活动海报设计</li><li>线下落地物料设计</li></ul>
+  </details>
+  </div>
+</section>
+<div class="subh"><h2 style="margin-top:8px">工具与项目实践</h2></div>
+<div class="exp s"><div class="l"><b class="hn"><span>营销内容制作</span></b></div><div><div class="chips" style="margin-top:0"><span class="tag">Canva 可画</span><span class="tag">稿定设计</span><span class="tag">醒图</span><span class="tag">剪映</span></div><p class="tl">用于社媒图文排版、活动物料制作、图片处理与短视频剪辑。</p></div></div>
+<div class="exp s"><div class="l"><b class="hn"><span>AI 辅助策划与创作</span></b></div><div><div class="chips" style="margin-top:0"><span class="tag">ChatGPT</span><span class="tag">Claude</span><span class="tag">DeepSeek</span></div><p class="tl">用于选题梳理、文案迭代、提示词设计与视觉草案生成，并人工核对信息和最终表达。</p></div></div>
+<div class="exp s"><div class="l"><b class="hn"><span>工作流与网站实践</span></b></div><div><div class="chips" style="margin-top:0"><span class="tag">Dify（Workflow）</span><span class="tag">Codex</span><span class="tag">Git / GitHub</span><span class="tag">React</span><span class="tag">Vite</span><span class="tag">Three.js</span></div><p class="tl">用于 AI 工作流搭建、网页迭代与项目版本管理。</p></div></div>
+<div class="subh"><h2 style="margin-top:8px">教育背景</h2></div>
+<div class="exp s"><div class="l"><b>柳州工学院</b></div><div><p style="margin:0">财务管理 ｜ 本科 ｜ 2017.09–2023.06</p></div></div>
+</section>
+
+<!-- 作品集 -->
+<section class="page" id="p-portfolio" data-cta>
+<span class="eyebrow">Portfolio ｜ 能力作品集</span><h1>作品集</h1>
+<section class="interactive-portfolio" aria-labelledby="interactive-portfolio-title">
+  <h2 id="interactive-portfolio-title">市场与营销策划案例</h2>
+  <iframe class="interactive-portfolio-frame" title="市场与营销策划互动作品集"
+    data-srcdoc="&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;zh-CN&quot;&gt;
+&lt;head&gt;
+&lt;base href=&quot;about:srcdoc&quot;&gt;
+&lt;meta charset=&quot;utf-8&quot;&gt;
+&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+&lt;title&gt;市场与营销策划作品集 · 可交互原型&lt;/title&gt;
+&lt;link rel=&quot;icon&quot; href=&quot;data:image/svg+xml,%3Csvg xmlns=&#x27;http://www.w3.org/2000/svg&#x27; viewBox=&#x27;0 0 32 32&#x27;%3E%3Crect width=&#x27;32&#x27; height=&#x27;32&#x27; fill=&#x27;%2312332A&#x27;/%3E%3Cpath d=&#x27;M7 23V9h3v11h4V9h3v11h5v3H7z&#x27; fill=&#x27;%23EDEFE9&#x27;/%3E%3C/svg%3E&quot;&gt;
+&lt;style&gt;
+*{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --paper:#F4F4EF;--ink:#121517;--sub:#5C605D;--line:#D6D5CB;--wash:#EAEAE2;--white:#FFFEFA;
+  --pine:#1C4A3C;--deep:#12332A;--pine2:#2E6B55;--pineSoft:#DEE8E0;--amber:#8A6B2F;
+  --serif:&quot;Noto Serif SC&quot;,&quot;Songti SC&quot;,&quot;SimSun&quot;,serif;
+  --sans:&quot;Noto Sans SC&quot;,&quot;Microsoft YaHei&quot;,&quot;PingFang SC&quot;,sans-serif;
+  --mono:ui-monospace,&quot;Cascadia Mono&quot;,Consolas,&quot;Courier New&quot;,monospace;
+}
+html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:14.5px;line-height:1.86;-webkit-font-smoothing:antialiased}
+.serif{font-family:var(--serif)}
+.mono{font-family:var(--mono);font-variant-numeric:tabular-nums}
+a{color:inherit}
+#prog{position:fixed;top:0;left:0;height:2px;width:0;background:var(--pine2);z-index:80;transition:width .1s linear}
+.page{max-width:1200px;margin:0 auto;padding:0 22px}
+@media(min-width:960px){.page{padding:0 40px}}
+
+/* ===== 导航 ===== */
+.topnav{position:absolute;top:0;left:0;right:0;z-index:50;display:flex;justify-content:space-between;align-items:center;padding:22px 20px;font-size:12px;color:rgba(255,255,255,.7)}
+@media(min-width:960px){.topnav{padding:26px 34px}}
+.topnav .lg{font-family:var(--mono);letter-spacing:.14em;font-size:11px;color:rgba(255,255,255,.85)}
+.topnav nav{display:flex;gap:20px}
+.topnav a{text-decoration:none;padding-bottom:4px;border-bottom:1px solid rgba(255,255,255,.16);transition:.2s}
+.topnav a:hover{color:#fff;border-bottom-color:#fff}
+@media(max-width:700px){.topnav nav a:nth-child(n+4){display:none}}
+
+/* ===== 首屏 ===== */
+.hero{background:var(--deep);color:#EDEFE9;padding:110px 0 0;position:relative}
+@media(min-width:960px){.hero{padding:150px 0 0}}
+.hero .kick{font-size:12px;letter-spacing:.06em;color:rgba(237,239,233,.62);display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.hero .kick i{font-style:normal;width:16px;height:1px;background:rgba(237,239,233,.4);display:inline-block}
+.hero h1{font-family:var(--serif);font-weight:600;font-size:38px;line-height:1.22;letter-spacing:-.01em;margin-top:26px}
+@media(min-width:760px){.hero h1{font-size:58px}}
+@media(min-width:1100px){.hero h1{font-size:74px}}
+.hero h1 em{font-style:normal;color:#B7D2C2}
+.hero .sub{margin-top:26px;font-size:13.5px;line-height:1.95;color:rgba(237,239,233,.7);max-width:34em}
+.hero .who{margin-top:30px;display:flex;flex-wrap:wrap;gap:8px 22px;font-size:12px;color:rgba(237,239,233,.55)}
+.hero .who b{color:#EDEFE9;font-weight:400}
+.hero-body{display:grid;gap:34px;margin-top:58px}
+@media(min-width:900px){.hero-body{grid-template-columns:1fr 300px;align-items:start;gap:56px}}
+.portrait{border:1px solid rgba(237,239,233,.18);aspect-ratio:3/4;position:relative;display:grid;place-items:center;background:rgba(255,255,255,.03)}
+.portrait span{font-size:11px;color:rgba(237,239,233,.45);letter-spacing:.04em;text-align:center;line-height:1.7}
+.portrait .tag{position:absolute;top:10px;left:10px;font-family:var(--mono);font-size:9.5px;color:rgba(237,239,233,.5)}
+.kpis{display:grid;grid-template-columns:repeat(2,1fr);border-top:1px solid rgba(237,239,233,.16);border-left:1px solid rgba(237,239,233,.16);margin-top:40px}
+@media(min-width:760px){.kpis{grid-template-columns:repeat(4,1fr)}}
+.kpi{padding:20px 16px 22px;border-right:1px solid rgba(237,239,233,.16);border-bottom:1px solid rgba(237,239,233,.16)}
+.kpi .n{font-family:var(--serif);font-size:27px;font-weight:600;color:#fff;line-height:1.2;letter-spacing:-.01em}
+@media(min-width:760px){.kpi .n{font-size:32px}}
+.kpi .c{font-size:11px;color:rgba(237,239,233,.55);margin-top:7px;line-height:1.6}
+
+/* 时间轴 */
+.tl{display:grid;gap:0;margin:52px 0 0;border-top:1px solid rgba(237,239,233,.16);padding-top:24px}
+@media(min-width:820px){.tl{grid-template-columns:repeat(3,1fr);gap:30px}}
+.tli{padding:0 0 22px;display:grid;grid-template-columns:auto 1fr;gap:12px;align-items:start}
+.tli .dot{width:7px;height:7px;border:1px solid rgba(237,239,233,.5);margin-top:9px;border-radius:50%}
+.tli.now .dot{background:#B7D2C2;border-color:#B7D2C2}
+.tli .co{font-size:13px;color:#EDEFE9}
+.tli .yr{font-family:var(--mono);font-size:10.5px;color:rgba(237,239,233,.5);margin-top:3px}
+.tli .ro{font-size:11.5px;color:rgba(237,239,233,.6);margin-top:5px;line-height:1.65}
+.scrollhint{padding:34px 0 40px;font-size:11px;color:rgba(237,239,233,.4);display:flex;align-items:center;gap:10px}
+.scrollhint i{width:1px;height:30px;background:rgba(237,239,233,.35);display:block;animation:hint 2.4s ease-in-out infinite}
+@keyframes hint{0%,100%{transform:scaleY(.4);opacity:.2}50%{transform:scaleY(1);opacity:.9}}
+
+/* ===== 章节通用 ===== */
+.sec{padding:80px 0 0}
+@media(min-width:960px){.sec{padding:140px 0 0}}
+.sechd .no{font-family:var(--mono);font-size:10.5px;letter-spacing:.16em;color:var(--pine2);display:block;margin-bottom:20px}
+.sechd h2{font-family:var(--serif);font-weight:600;font-size:28px;line-height:1.34;letter-spacing:-.005em}
+@media(min-width:760px){.sechd h2{font-size:40px}}
+.sechd p{margin-top:20px;font-size:13.5px;color:var(--sub);max-width:42ch;line-height:1.9}
+.edge{margin-top:30px;padding:14px 16px;border-left:2px solid var(--pineSoft);font-size:12px;color:var(--sub);background:#FAFAF6}
+
+/* ===== 方法链路 ===== */
+.pipe{margin-top:34px;border:1px solid var(--line);background:var(--white)}
+.prow{display:grid;grid-template-columns:repeat(2,1fr);border-bottom:1px solid var(--line)}
+@media(min-width:820px){.prow{grid-template-columns:repeat(6,1fr)}}
+.pnode{border:0;background:transparent;text-align:left;padding:16px 13px 18px;cursor:pointer;position:relative;border-right:1px solid var(--line);border-bottom:1px solid var(--line);transition:.18s}
+.pnode:last-child{border-right:0}
+.pnode:hover{background:var(--pineSoft)}
+.pnode.on{background:var(--pine);color:#fff}
+.pnode .i{font-family:var(--mono);font-size:9.5px;color:var(--sub);display:block;margin-bottom:9px}
+.pnode.on .i{color:rgba(255,255,255,.65)}
+.pnode .t{font-size:13px;font-weight:500}
+.pcap{padding:18px 16px 20px;min-height:96px}
+.pcap b{display:block;font-family:var(--serif);font-size:15px;margin-bottom:5px;color:var(--pine)}
+.pcap p{font-size:12.5px;color:var(--sub);line-height:1.75}
+.pcap p + p{margin-top:6px}
+.pcap .out{font-family:var(--mono);font-size:11px;color:var(--pine2);margin-top:8px;display:block}
+
+/* ===== 旗舰案例（深色） ===== */
+.case{background:var(--deep);color:#EDEFE9;margin-top:140px;padding:88px 0 96px}
+@media(min-width:960px){.case{padding:112px 0 128px}}
+.case .sechd h2{color:#fff}
+.case .sechd p{color:rgba(237,239,233,.68)}
+.case .sechd .no{color:#B7D2C2}
+.case-grid{display:block;margin-top:40px}
+@media(min-width:960px){.case-grid{display:grid;grid-template-columns:68px minmax(0,1fr);gap:40px}}
+.bside{display:flex;gap:0;position:sticky;top:0;z-index:20;background:var(--deep);padding:10px 0;border-bottom:1px solid rgba(237,239,233,.14);margin-bottom:8px}
+@media(min-width:960px){
+  .bside{flex-direction:column;border-bottom:0;border-left:1px solid rgba(237,239,233,.14);padding:4px 0 4px 0;background:transparent;margin:0}
+}
+.bpill{flex:1;text-align:left;background:transparent;border:0;color:rgba(237,239,233,.42);padding:8px 10px;font-size:11.5px;cursor:pointer;position:relative;transition:.2s;white-space:nowrap}
+@media(min-width:960px){.bpill{flex:none;padding:10px 12px;writing-mode:horizontal-tb;border-bottom:1px solid rgba(237,239,233,.1)}}
+.bpill.on{color:#fff;background:rgba(255,255,255,.07)}
+@media(min-width:960px){.bpill.on{background:transparent;border-bottom-color:transparent}}
+@media(min-width:960px){.bpill.on:before{content:&quot;&quot;;position:absolute;left:-1px;top:8px;bottom:8px;width:2px;background:#B7D2C2}}}
+.bpill .k{font-family:var(--mono);font-size:9px;display:block;opacity:.6}
+.bside-l{display:none}
+@media(min-width:960px){.bside-l{display:block;font-size:10px;color:rgba(237,239,233,.45);padding:14px 12px 0;letter-spacing:.08em}}
+.blk{scroll-margin-top:14px;padding:26px 0 44px;border-bottom:1px solid rgba(237,239,233,.12)}
+.blk:last-child{border-bottom:0}
+.blk h3{font-family:var(--serif);font-size:21px;color:#fff;font-weight:600;display:flex;align-items:baseline;gap:12px}
+@media(min-width:760px){.blk h3{font-size:27px}}
+.blk h3 span{font-family:var(--mono);font-size:10px;color:#B7D2C2;font-weight:400;letter-spacing:.1em}
+.blk .lead{font-family:var(--serif);font-size:16px;line-height:1.9;color:rgba(237,239,233,.88);margin-top:14px;max-width:36em}
+@media(min-width:760px){.blk .lead{font-size:18px}}
+.blk p.body{font-size:13px;color:rgba(237,239,233,.62);margin-top:14px;max-width:36em;line-height:1.95}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.meta span{font-size:11px;border:1px solid rgba(237,239,233,.22);padding:3px 10px;color:rgba(237,239,233,.72)}
+.meta span b{font-weight:400;color:#fff}
+
+/* 动作分镜 */
+.acts{display:grid;gap:12px;margin-top:22px}
+@media(min-width:700px){.acts{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1000px){.acts{grid-template-columns:repeat(5,1fr);gap:9px}}
+.act{border:1px solid rgba(237,239,233,.14);background:rgba(255,255,255,.035)}
+.act .pic{aspect-ratio:4/3;border-bottom:1px solid rgba(237,239,233,.12);display:grid;place-items:center;background:rgba(255,255,255,.04);position:relative}
+.act .pic span{font-size:10px;color:rgba(237,239,233,.38);letter-spacing:.03em}
+.act .tx{padding:10px 11px 13px}
+.act .tx b{display:block;font-size:12px;font-weight:500;color:#fff;line-height:1.5}
+.act .tx em{display:block;font-style:normal;font-size:10.5px;color:rgba(237,239,233,.5);margin-top:4px}
+
+/* 结果 */
+.res{display:grid;gap:1px;background:rgba(237,239,233,.14);border:1px solid rgba(237,239,233,.14);margin-top:24px}
+@media(min-width:700px){.res{grid-template-columns:1.2fr 1fr 1fr}}
+.res &gt; div{background:var(--deep);padding:20px 16px 22px}
+.res .big{font-family:var(--serif);font-size:38px;font-weight:600;color:#fff;line-height:1.15;letter-spacing:-.01em}
+.res .big small{font-size:.5em}
+.res .lab{font-size:11px;color:rgba(237,239,233,.6);margin-top:8px;line-height:1.65}
+.res .cal{font-family:var(--mono);font-size:10px;color:#C9B98C;margin-top:10px;display:block;line-height:1.6}
+.review{margin-top:22px;border-left:2px solid #B7D2C2;padding-left:14px;font-size:13px;color:rgba(237,239,233,.72);max-width:46em}
+.review b{color:#fff;font-weight:500}
+
+/* ===== 私域 / 切换器 ===== */
+.sw{display:flex;flex-wrap:wrap;gap:6px;margin-top:30px;border-bottom:1px solid var(--line);padding-bottom:14px}
+.sw button{border:1px solid var(--line);background:transparent;padding:9px 14px;font-size:12px;cursor:pointer;border-radius:2px;color:var(--sub);transition:.16s}
+.sw button.on{background:var(--pine);border-color:var(--pine);color:#fff}
+.swwrap{margin-top:26px;display:grid;gap:22px}
+@media(min-width:960px){.swwrap{grid-template-columns:minmax(0,1fr) 320px;gap:36px;align-items:start}}
+.swmain{border:1px solid var(--line);background:var(--white);padding:24px 20px}
+@media(min-width:760px){.swmain{padding:30px 28px}}
+.swmain h3{font-family:var(--serif);font-size:21px;font-weight:600}
+.swmain .sub2{font-size:11.5px;color:var(--pine2);margin-top:6px;font-family:var(--mono)}
+.swmain dl{display:grid;gap:20px;margin-top:26px}
+.swmain dt{font-size:11px;color:var(--sub);letter-spacing:.03em}
+.swmain dd{font-size:13.5px;line-height:1.85;color:#3A3E3B;margin-top:4px}
+.swres{margin-top:22px;padding-top:18px;border-top:1px solid var(--line);display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+.swres .b{font-family:var(--serif);font-size:30px;font-weight:600;color:var(--pine)}
+.swres .c{font-size:11px;color:var(--sub);font-family:var(--mono)}
+.ladder{border:1px solid var(--line);background:#FAFAF6;padding:20px 18px}
+.ladder h4{font-size:12px;color:var(--sub);font-weight:400;letter-spacing:.02em;margin-bottom:14px}
+.lv{display:grid;grid-template-columns:26px 1fr;gap:10px;padding:11px 0;border-top:1px solid var(--line);font-size:12px;line-height:1.65}
+.lv b{font-family:var(--mono);font-size:11px;color:var(--pine);padding-top:2px}
+.lv span{color:var(--sub)}
+.lv span strong{color:var(--ink);font-weight:500;display:block;font-size:12.5px;margin-bottom:1px}
+
+/* ===== 双案例 ===== */
+.duo{display:grid;gap:18px;margin-top:32px}
+@media(min-width:880px){.duo{grid-template-columns:1fr 1fr}}
+.duo article{border:1px solid var(--line);background:var(--white);display:grid;grid-template-rows:auto 1fr auto}
+.duo .dh{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:16px 18px;border-bottom:1px solid var(--line)}
+.duo .dh b{font-family:var(--serif);font-size:17px;font-weight:600}
+.duo .dh span{font-family:var(--mono);font-size:10px;color:var(--sub)}
+.duo .db{padding:18px}
+.duo .db p{font-size:13px;color:var(--sub);line-height:1.8}
+.duo .db p + p{margin-top:10px}
+.duo .db .stp{display:flex;flex-wrap:wrap;gap:5px;margin-top:14px}
+.duo .db .stp i{font-style:normal;font-size:11px;border:1px solid var(--line);padding:2px 8px;color:var(--sub);background:#FAFAF6}
+.duo .df{padding:12px 18px;border-top:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;gap:10px}
+.duo .df .n{font-family:var(--serif);font-size:20px;font-weight:600;color:var(--pine)}
+.duo .df .l{font-size:10.5px;color:var(--sub);font-family:var(--mono)}
+.toggle{border:0;background:transparent;font-size:11.5px;color:var(--pine);cursor:pointer;padding:4px 0;border-bottom:1px solid var(--pineSoft)}
+.more{display:grid;grid-template-rows:0fr;transition:grid-template-rows .3s}
+.more.open{grid-template-rows:1fr}
+.more &gt; div{overflow:hidden}
+.more ul{list-style:none;padding:0 0 4px}
+.more li{font-size:12px;color:var(--sub);padding:5px 0;border-top:1px solid var(--line)}
+
+/* ===== 证据墙 ===== */
+.wall{display:grid;gap:32px;margin-top:44px}
+.wall &gt; *{min-width:0}
+@media(min-width:960px){.wall{grid-template-columns:320px minmax(0,1fr);gap:56px;align-items:start}}
+.datacard{border:1px solid var(--line);background:var(--white)}
+.dc-hd{padding:16px 18px 12px;border-bottom:1px solid var(--line);font-size:11px;color:var(--sub);display:flex;justify-content:space-between}
+.dc-grid{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line)}
+.dc-cell{background:var(--white);padding:15px 14px 16px}
+.dc-cell .n{font-family:var(--serif);font-size:24px;font-weight:600;color:var(--ink);line-height:1.2}
+.dc-cell .l{font-size:10.5px;color:var(--sub);margin-top:5px}
+.dc-ft{padding:16px 18px 18px;font-size:12.5px;color:var(--sub);line-height:1.75;border-top:1px solid var(--line)}
+.dc-ft b{color:var(--pine)}
+.mini{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px;font-family:var(--mono);font-size:10.5px;color:var(--sub)}
+.mini span{border-left:1px solid var(--line);padding-left:8px}
+.gal-hd{display:flex;justify-content:space-between;align-items:baseline;font-size:11px;color:var(--sub);margin-bottom:10px}
+.gal{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px;cursor:grab;width:100%;max-width:100%;min-width:0}
+.gal::-webkit-scrollbar{height:3px}
+.gal::-webkit-scrollbar-thumb{background:var(--line)}
+.gtile{flex:0 0 210px;scroll-snap-align:start;border:1px solid var(--line);background:var(--white)}
+@media(min-width:760px){.gtile{flex:0 0 240px}}
+.gtile .pic{aspect-ratio:3/4;display:grid;place-items:center;background:#F0F0E9;border-bottom:1px solid var(--line)}
+
+.gtile .pic span{font-size:10.5px;color:#9AA09B;letter-spacing:.03em;text-align:center;padding:0 12px;line-height:1.7}
+.gtile .cap{padding:10px 11px 12px}
+.gtile .cap b{display:block;font-size:11.5px;font-weight:500}
+.gtile .cap em{display:block;font-style:normal;font-size:10px;color:var(--sub);margin-top:3px}
+.tools{margin-top:22px;font-size:11px;color:var(--sub);display:flex;flex-wrap:wrap;gap:6px 14px;border-top:1px solid var(--line);padding-top:14px}
+
+/* ===== 联系 ===== */
+.contact{padding:110px 0 80px;margin-top:90px;border-top:1px solid var(--ink)}
+@media(min-width:960px){.contact{padding:140px 0 90px}}
+.cgrid{display:grid;gap:30px}
+@media(min-width:900px){.cgrid{grid-template-columns:1fr 240px;align-items:end}}
+.contact h2{font-family:var(--serif);font-weight:600;font-size:30px;line-height:1.36}
+@media(min-width:760px){.contact h2{font-size:42px}}
+.contact .p{font-size:13px;color:var(--sub);margin-top:16px;max-width:40em}
+.clist{margin-top:28px;border-top:1px solid var(--line)}
+.cli{display:grid;grid-template-columns:76px 1fr;gap:14px;padding:12px 0;border-bottom:1px solid var(--line);font-size:13px;align-items:baseline}
+.cli .k{font-size:10.5px;color:var(--sub);font-family:var(--mono)}
+.cli .v{font-family:var(--mono);font-size:14px}
+.cli .v.pend{color:var(--sub);font-family:var(--sans);font-size:12.5px;display:flex;align-items:center;gap:8px}
+.qr{border:1px solid var(--line);aspect-ratio:1/1;max-width:220px;display:grid;place-items:center;background:#FAFAF6;position:relative}
+.qr span{font-size:10.5px;color:#9AA09B;text-align:center;line-height:1.7}
+.backrow{display:flex;flex-wrap:wrap;gap:9px;margin-top:34px}
+.btn{border:1px solid var(--ink);background:transparent;padding:10px 16px;font-size:12.5px;cursor:pointer;border-radius:2px;transition:.18s;text-decoration:none;display:inline-flex;align-items:center;gap:8px}
+.btn:hover{background:var(--ink);color:var(--paper)}
+.btn.pine{border-color:var(--pine);color:var(--pine)}
+.btn.pine:hover{background:var(--pine);color:#fff}
+footer{border-top:1px solid var(--line);padding:20px 0 44px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;font-size:10.5px;color:var(--sub)}
+
+/* ===== 待补标记 ===== */
+.ph{position:relative}
+body.phon .ph{outline:1px dashed var(--amber);outline-offset:2px}
+body.phon .ph:after{content:&quot;&quot;;position:absolute;top:-1px;left:-1px;width:0;height:0;border-top:7px solid var(--amber);border-right:7px solid transparent}
+.fab{position:fixed;right:16px;bottom:16px;z-index:60;display:flex;align-items:center;gap:8px;background:var(--ink);color:#fff;border:0;padding:10px 14px;font-size:11.5px;border-radius:2px;cursor:pointer;opacity:.9}
+.fab:hover{opacity:1}
+.fab .d{width:6px;height:6px;background:var(--amber);border-radius:50%}
+
+/* ===== 抽屉 ===== */
+.drawer{position:fixed;inset:0;z-index:90;display:none;background:rgba(18,21,23,.62);backdrop-filter:blur(2px);padding:24px}
+.drawer.on{display:grid;place-items:center}
+.dbox{background:var(--paper);max-width:720px;width:100%;border:1px solid var(--ink);position:relative}
+.dbox .hd{display:flex;justify-content:space-between;align-items:baseline;padding:14px 18px;border-bottom:1px solid var(--line);font-size:12px}
+.dbox .hd b{font-family:var(--serif);font-size:15px}
+.dbox .img{aspect-ratio:4/3;display:grid;place-items:center;background:#EFEFE7;border-bottom:1px solid var(--line)}
+.dbox .img span{font-size:12px;color:#9AA09B;text-align:center;line-height:1.8;padding:0 24px}
+.dbox .ft{padding:14px 18px 18px;font-size:12px;color:var(--sub);line-height:1.75}
+.x{border:0;background:transparent;font-size:20px;line-height:1;cursor:pointer;color:var(--sub);padding:4px 6px}
+#toast{position:fixed;left:50%;bottom:64px;transform:translate(-50%,14px);background:var(--ink);color:#fff;font-size:11.5px;padding:10px 16px;border-radius:2px;opacity:0;pointer-events:none;transition:.22s;z-index:100;max-width:86vw;text-align:center}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+
+/* ===== 索引轨 ===== */
+.rail{display:none}
+@media(min-width:1180px){
+  .rail{display:block;position:fixed;left:calc(50% - 630px - 26px);top:50%;transform:translateY(-50%);z-index:40}
+  .rail ul{list-style:none;display:grid;gap:10px}
+  .rail a{display:flex;align-items:center;gap:9px;text-decoration:none;font-size:10px;color:var(--sub);opacity:.65;transition:.2s}
+  .rail a:hover{opacity:1}
+  .rail i{width:14px;height:1px;background:var(--sub);display:block;transition:.2s}
+  .rail a.on{opacity:1;color:var(--pine)}
+  .rail a.on i{width:22px;background:var(--pine)}
+  @media(max-width:1180px){.rail{display:none}}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+@media(max-width:899px){
+  .portrait{aspect-ratio:auto;height:300px}
+  .act .pic{aspect-ratio:auto;height:176px}
+}
+
+:root {
+  --paper:#fdfdfc; --ink:#1d1c1a; --sub:#625b53; --line:#d8d3cd;
+  --wash:#f1efec; --white:#fff; --pine:#8a492e; --deep:#f9f8f6;
+  --pine2:#8a492e; --pineSoft:#efe5da; --amber:#8a6b2f;
+  --serif:&quot;Microsoft YaHei&quot;,&quot;PingFang SC&quot;,system-ui,sans-serif;
+  --sans:var(--serif);
+}
+.topnav,.hero,.case { color:var(--ink); }
+.topnav .lg,.topnav a,.hero .kick,.hero .sub,.hero .who,.hero .who b,
+.portrait span,.portrait .tag,.kpi .c,.tli .co,.tli .yr,.tli .ro,.scrollhint,
+.case .sechd p,.bside-l,.bpill,.blk .lead,.blk p.body,.meta span,.act .pic span,
+.act .tx em,.res .lab,.review,.gtile .pic span,.dbox .img span { color:var(--sub); }
+.topnav a { border-color:var(--line); }
+.topnav a:hover,.hero h1 em,.case .sechd .no,.blk h3 span,.kpi .n { color:var(--pine); }
+.hero,.case { background:var(--deep); }
+.hero { padding-top:78px; }
+.hero h1 { font-weight:700; font-size:clamp(25px, 5vw, 52px); }
+.hero-intro { display:grid; grid-template-columns:minmax(0,1fr) minmax(170px,240px); align-items:start; gap:24px; }
+.hero-intro .marketing-mark { margin-top:30px; }
+.hero-body { margin-top:20px; display:block; }
+.hero-body &gt; div:first-child { min-width:0; }
+.hero-body .kpis { margin-top:0; }
+.marketing-mark {
+  display:grid; place-items:center; min-width:0; padding:8px 16px;
+  border:1px solid var(--line); border-radius:12px; background:#f3ede6; color:var(--pine);
+}
+.marketing-mark svg { display:block; width:100%; max-width:250px; height:auto; }
+.marketing-trend { stroke-dasharray:1; animation:trace-trend .8s ease-out both; }
+@keyframes trace-trend { from { stroke-dashoffset:1; } to { stroke-dashoffset:0; } }
+@media (max-width:680px) {
+  .hero-intro { grid-template-columns:minmax(0,1fr); gap:12px; }
+  .hero-intro .marketing-mark { margin-top:0; width:min(100%,172px); padding:4px 10px; }
+}
+.hero .tl { margin-top:28px; padding-top:20px; }
+.hero .scrollhint { padding:15px 0 24px; }
+.timeline-role { margin-top:4px; font-size:11.5px; color:var(--sub); }
+.metrics-evidence { margin:0; padding:12px; background:var(--wash); }
+.metrics-evidence img { display:block; width:100%; max-width:400px; height:auto; margin:auto; border:1px solid var(--line); border-radius:10px; }
+.hero .kick i,.scrollhint i,.tli.now .dot { background:var(--pine); }
+.portrait,.kpis,.kpi,.tl,.tli .dot,.bside,.bpill,.blk,.meta span,.act,.act .pic,.res { border-color:var(--line); }
+.tli.now .dot { border-color:var(--pine); }
+.case { margin-top:58px; padding:48px 0; border-block:1px solid var(--line); }
+.sec { padding-top:54px; }
+.sechd .no { margin-bottom:10px; }
+.sechd h2 { font-size:clamp(24px, 4vw, 36px); }
+.case .sechd h2,.blk h3,.meta span b,.act .tx b,.res .big,.review b { color:var(--ink); }
+.bpill.on { color:var(--pine); background:var(--pineSoft); }
+.bpill.on::before { background:var(--pine); }
+.act,.portrait,.res,.gtile .pic,.dbox .img { background:var(--wash); }
+.review { border-color:var(--pine); }
+.pipe,.swmain,.gtile,.dbox { border-radius:12px; overflow:hidden; }
+.pnode,.sw button,.bpill,.fab { font-family:var(--sans); }
+.fab { border-radius:8px; }
+.contact { margin-top:54px; padding:48px 0; }
+.contact .cgrid { align-items:center; }
+.contact .cli { grid-template-columns: minmax(2.4em, 64px) minmax(0, 1fr) auto; gap:8px; align-items:center; }
+.contact .cli .v { overflow-wrap:anywhere; }
+.contact-copy { font:inherit; color:var(--pine); background:var(--white); border:1px solid var(--line); border-radius:6px; min-height:36px; padding:3px 10px; cursor:pointer; }
+.contact-copy:hover { background:var(--pineSoft); }
+.contact-status { min-height:1.7em; color:var(--sub); font-size:12px; }
+.contact .backrow { margin-top:12px; }
+.contact-qr { width:120px; padding:7px; border:1px solid var(--line); border-radius:10px; background:var(--white); text-align:center; }
+.contact-qr img { display:block; width:100%; height:auto; }
+.contact-qr figcaption { font-size:11px; color:var(--sub); }
+.pipe .pcap { min-height:114px; padding-bottom:12px; }
+.pipeline-assets { padding:0 16px 16px; }
+.pipeline-assets &gt; * { display:none; }
+.pipe:has(.pnode[data-k=&quot;0&quot;].on) .channel-logos { display:flex; }
+.pipe:has(.pnode[data-k=&quot;1&quot;].on) [data-step=&quot;1&quot;],
+.pipe:has(.pnode[data-k=&quot;2&quot;].on) [data-step=&quot;2&quot;],
+.pipe:has(.pnode[data-k=&quot;3&quot;].on) [data-step=&quot;3&quot;],
+.pipe:has(.pnode[data-k=&quot;4&quot;].on) [data-step=&quot;4&quot;],
+.pipe:has(.pnode[data-k=&quot;5&quot;].on) [data-step=&quot;5&quot;] { display:block; }
+.channel-logos { flex-wrap:wrap; gap:8px 18px; list-style:none; }
+.channel-logos li { display:flex; gap:7px; align-items:center; font-size:12px; color:var(--sub); }
+.channel-icon { display:grid; place-items:center; width:32px; height:32px; border-radius:8px; color:white; }
+.channel-icon svg { width:25px; height:25px; }
+.channel-red { background:#e82f45; font-size:8px; font-weight:700; }
+.channel-wechat { background:#17864d; }
+.channel-video { background:#ae5b17; }
+.pipeline-figure { max-width:680px; }
+.pipeline-figure img { display:block; max-width:100%; width:auto; height:auto; max-height:285px; border:1px solid var(--line); border-radius:8px; }
+.pipeline-figure figcaption { margin-top:5px; font-size:12px; color:var(--sub); }
+@media (min-width:760px) {
+  .pipe { display:grid; grid-template-columns:minmax(0, 56fr) minmax(0, 44fr); align-items:start; }
+  .pipe &gt; .prow { grid-column:1 / -1; }
+  .pipe &gt; .pcap { grid-column:1; padding:18px 12px 20px 16px; }
+  .pipe &gt; .pipeline-assets { grid-column:2; min-width:0; padding:18px 16px 20px 12px; }
+}
+@media(min-width:760px) { .contact .cgrid { grid-template-columns:minmax(0,1fr) auto; column-gap:28px; } }
+:is(a,button,[tabindex]):focus-visible { outline:2px solid var(--pine); outline-offset:2px; }
+
+.act .action-evidence { width:100%; border:0; border-bottom:1px solid var(--line); padding:6px; cursor:zoom-in; }
+.action-evidence img { display:block; width:100%; height:100%; position:absolute; inset:0; padding:6px; object-fit:contain; }
+.action-preview { position:fixed; inset:0; margin:auto; max-width:94vw; max-height:88vh; overflow:auto; padding:12px; background:var(--white); border:1px solid var(--line); border-radius:12px; }
+.action-preview::backdrop { background:#1d1c1aaa; }
+.action-preview img { display:block; max-width:100%; width:auto; height:auto; margin:auto; }
+.action-preview button { display:block; margin:0 0 8px auto; }
+
+
+.acts.actions-ready {
+  grid-template-columns: minmax(145px, .34fr) minmax(0, 1fr);
+  gap: 0;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--white);
+}
+.actions-rail { display:grid; align-content:start; gap:5px; padding:12px; background:var(--deep); border-right:1px solid var(--line); border-radius:12px 0 0 12px; }
+.actions-rail button { display:flex; align-items:center; gap:10px; padding:9px 10px; min-height:44px; border:1px solid transparent; border-radius:7px; background:transparent; color:var(--ink); font:inherit; text-align:left; cursor:pointer; }
+.actions-rail button:hover { background:var(--wash); }
+.actions-rail button[aria-pressed=&quot;true&quot;] { background:var(--pine); color:white; }
+.actions-rail span { font-size:11px; font-variant-numeric:tabular-nums; }
+.actions-ready .act { display:flex; flex-direction:column; min-width:0; padding:18px; background:transparent; border:0; }
+.actions-ready .act[hidden] { display:none; }
+.actions-ready .act .tx { order:-1; padding:0 0 12px; }
+.actions-ready .act .tx b { font-size:19px; font-weight:700; }
+.actions-ready .act .tx em { font-size:13px; }
+.actions-ready .act .action-evidence { height:clamp(200px,34vw,320px); aspect-ratio:auto; border:1px solid var(--line); border-radius:8px; background:var(--deep); }
+.actions-ready .action-evidence img { padding:12px; }
+.actions-ready .action-evidence::after { content:&quot;放大查看&quot;; position:absolute; right:8px; bottom:8px; padding:2px 8px; border-radius:5px; color:white; background:#423226; font:12px/1.8 var(--sans); }
+.action-preview { padding:0; }
+.action-preview form { position:sticky; top:0; z-index:1; display:flex; justify-content:space-between; align-items:center; gap:12px; padding:8px 12px; background:var(--white); border-bottom:1px solid var(--line); }
+.action-preview button { margin:0; min-height:44px; padding:6px 13px; color:white; background:var(--pine); border-color:var(--pine); border-radius:7px; white-space:nowrap; }
+.action-preview img { padding:12px; }
+@media(max-width:650px) {
+  .acts.actions-ready { grid-template-columns:minmax(0,1fr); }
+  .actions-rail { display:flex; overflow:auto; padding:8px; border-right:0; border-bottom:1px solid var(--line); border-radius:12px 12px 0 0; }
+  .actions-rail button { flex:none; white-space:nowrap; }
+  .actions-ready .act { padding:12px; }
+}
+
+
+.context-layout { display:grid; align-items:start; grid-template-columns:minmax(0, 1.2fr) minmax(0, 1fr); gap:20px; margin-top:14px; }
+.context-layout .lead { margin-top:0; }
+.context-figure { min-width:0; width:100%; max-width:340px; }
+.context-image { position:relative; display:block; width:100%; border:1px solid var(--line); border-radius:10px; background:#fff; overflow:hidden; cursor:zoom-in; }
+.context-image img { position:static; display:block; width:100%; height:auto; padding:0; }
+.context-image span { position:absolute; right:8px; bottom:8px; padding:4px 9px; background:#423226; color:#fff; border-radius:5px; font:12px/1.6 var(--sans); }
+.context-figure figcaption { margin-top:6px; font-size:12px; color:var(--sub); }
+@media(max-width:650px) { .context-layout { grid-template-columns:minmax(0,1fr); gap:15px; } }
+
+
+.context-layout { grid-template-columns:minmax(0, 1fr) minmax(210px, 32%); column-gap:clamp(20px,4vw,50px); align-items:center; }
+.context-figure { max-width:300px; justify-self:start; }
+.context-image img { width:100%; height:auto; }
+@media(max-width:650px) {
+  .context-layout { grid-template-columns:minmax(0,1fr); gap:16px; }
+  .context-figure { width:min(100%, 280px); }
+}
+
+.decision-evidence { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px; max-width:690px; margin-top:22px; }
+.decision-card { min-width:0; overflow:hidden; border:1px solid var(--line); border-radius:10px; background:var(--white); }
+.decision-image { display:block; position:relative; overflow:hidden; width:100%; height:clamp(220px,36vw,340px); padding:10px; border:0; border-bottom:1px solid var(--line); background:var(--deep); cursor:zoom-in; }
+.decision-image img { display:block; width:100%; height:100%; padding:0; object-fit:contain; object-position:center top; }
+.decision-image span { position:absolute; right:8px; bottom:8px; padding:3px 8px; border-radius:5px; background:#423226; color:#fff; font:12px/1.6 var(--sans); }
+.decision-card figcaption { color:var(--ink); font-size:13px; font-weight:600; padding:9px 12px 4px; }
+.decision-card a { display:inline-flex; align-items:center; gap:5px; min-height:40px; margin:0 12px 4px; color:var(--pine); font-size:13px; text-underline-offset:3px; }
+@media(max-width:560px) {
+  .decision-evidence { gap:8px; }
+  .decision-image { height:clamp(175px,56vw,240px); padding:6px; }
+  .decision-card figcaption { padding-inline:8px; font-size:12px; }
+  .decision-card a { margin-inline:8px; font-size:12px; }
+}
+
+
+@media(min-width:761px) {
+  .decision-evidence { grid-template-columns:repeat(3,minmax(0,1fr)); max-width:none; }
+}
+
+.marketing-scene .scene-block { margin-top:16px; }
+.marketing-scene h4 { color:var(--sub); font-size:12px; margin-bottom:6px; }
+.marketing-scene .scene-metrics { grid-template-columns:repeat(3,minmax(0,1fr)); gap:1px; margin:0; border:1px solid var(--line); border-radius:8px; overflow:hidden; background:var(--line); }
+.scene-metrics div { display:flex; flex-direction:column-reverse; justify-content:flex-end; min-width:0; padding:9px; background:var(--deep); }
+.marketing-scene .scene-metrics dd { margin:0; color:var(--pine); font-weight:700; font-size:clamp(16px,3vw,27px); line-height:1.25; }
+.scene-metrics dt { margin-top:4px; line-height:1.45; }
+.marketing-scene p { color:var(--sub); font-size:13px; line-height:1.7; }
+.marketing-scene p strong { color:var(--ink); }
+.scene-steps,.scene-projects { display:flex; flex-wrap:wrap; list-style:none; gap:4px 10px; font-size:12px; }
+.scene-steps { margin-top:8px; color:var(--pine); }
+.scene-steps li:not(:last-child)::after { content:&quot; →&quot;; margin-left:5px; }
+.scene-projects li { padding:2px 8px; background:var(--deep); border:1px solid var(--line); border-radius:4px; }
+@media(max-width:420px){ .scene-metrics div { padding:7px 5px; } }
+
+.marketing-scene .scene-metrics-single { grid-template-columns:minmax(0,1fr); max-width:210px; }
+.marketing-scene .scene-metrics-double { grid-template-columns:repeat(2,minmax(0,1fr)); }
+.marketing-scene .scene-employer { margin-top:4px; }
+.scene-evidence { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px; }
+.scene-evidence .decision-image { height:clamp(150px,32vw,260px); }
+.creator-workflow { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px; list-style:none; }
+.creator-workflow li { display:grid; gap:3px; padding:8px 10px; border:1px solid var(--line); border-radius:7px; background:var(--deep); }
+.creator-workflow strong { color:var(--pine); font-size:13px; }
+.creator-workflow span { color:var(--sub); font-size:12px; line-height:1.55; }
+.ladder .lv b:empty { display:none; }
+.ladder .lv:has(&gt;b:empty) { grid-template-columns:1fr; }
+
+.creator-case .scene-evidence .decision-image { height:clamp(120px, 22vw, 185px); }
+
+#swmain .scene-evidence .decision-image[aria-label=&quot;放大查看小红书 · 业主咨询&quot;] img {
+  object-view-box: inset(0 0 0 17%);
+  object-position: center;
+}
+
+.xhs-works { margin-bottom:22px; }
+.xhs-works h3 { font-size:16px; margin-bottom:10px; }
+.xhs-account { margin-bottom:10px; padding:10px 12px 2px; border:1px solid var(--line); border-radius:9px; background:var(--white); }
+.xhs-account h4 { color:var(--ink); font-size:13px; }
+.xhs-account p,.xhs-help { color:var(--sub); font-size:11px; }
+.xhs-account ul { list-style:none; margin-top:5px; }
+.xhs-account li + li { border-top:1px solid var(--line); }
+.xhs-account a { display:grid; grid-template-columns:minmax(0,1fr) auto; gap:10px; align-items:center; min-height:44px; padding:6px 0; font-size:13px; text-decoration:none; overflow-wrap:anywhere; }
+.xhs-account a:hover &gt; span { color:var(--pine); text-decoration:underline; text-underline-offset:3px; }
+.xhs-account small { color:var(--pine); font-size:11px; white-space:nowrap; }
+
+.xhs-account-description { display:inline-block; margin-inline-start:8px; font-size:12px; font-weight:400; color:var(--sub); }
+.gallery-featured { display:block; text-decoration:none; color:var(--ink); }
+.gallery-featured .pic { position:relative; overflow:hidden; }
+.gallery-featured img { position:absolute; inset:0; display:block; width:100%; height:100%; object-fit:cover; }
+.gallery-featured:hover .cap b { color:var(--pine); text-decoration:underline; text-underline-offset:3px; }
+@media(max-width:460px){ .xhs-account-description { display:block; margin-inline-start:0; } }
+
+.gallery-artwork { padding:0; font:inherit; color:var(--ink); text-align:left; cursor:zoom-in; }
+.gallery-artwork .pic { position:relative; overflow:hidden; background:var(--deep); }
+.gallery-artwork img { position:absolute; inset:0; width:100%; height:100%; object-fit:contain; }
+.gallery-artwork .cap { display:block; }
+.gallery-artwork:hover .cap b { color:var(--pine); }
+.gallery-sample-room img { object-view-box:inset(12% 3% 5% 4%); object-fit:cover; object-position:62% center; }
+
+.gallery-cover-link { cursor:pointer; }
+.gallery-account-link { display:inline-block; color:var(--pine); font-style:normal; text-underline-offset:3px; padding-block:3px; }
+.gallery-account-link:hover { color:var(--ink); }
+.gallery-featured:focus-within { outline:2px solid var(--pine); outline-offset:-2px; }
+.gallery-account-dialog { width:min(340px,92vw); }
+.gallery-account-dialog p { padding:12px; color:var(--sub); }
+
+.public-channel-evidence { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px; }
+.public-channel-evidence figure { min-width:0; margin:0; }
+.public-channel-evidence figcaption { margin-top:5px; color:var(--sub); font-size:12px; }
+.actions-ready .public-channel-evidence .action-evidence { height:clamp(225px,30vw,320px); }
+@media(max-width:650px) { .public-channel-evidence { grid-template-columns:minmax(0,1fr); } }
+&lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+&lt;div id=&quot;prog&quot;&gt;&lt;/div&gt;
+
+&lt;div class=&quot;topnav&quot;&gt;
+  &lt;div class=&quot;lg&quot;&gt;PORTFOLIO · 2026&lt;/div&gt;
+  &lt;nav&gt;
+    &lt;a href=&quot;#m&quot;&gt;方法&lt;/a&gt;
+    &lt;a href=&quot;#c1&quot;&gt;案例&lt;/a&gt;
+    &lt;a href=&quot;#c2&quot;&gt;私域&lt;/a&gt;
+    &lt;a href=&quot;#ev&quot;&gt;图文&lt;/a&gt;
+    &lt;a href=&quot;#ct&quot;&gt;联系&lt;/a&gt;
+  &lt;/nav&gt;
+&lt;/div&gt;
+
+&lt;aside class=&quot;rail&quot;&gt;&lt;ul id=&quot;railList&quot;&gt;&lt;/ul&gt;&lt;/aside&gt;
+
+&lt;!-- ===== 首屏 ===== --&gt;
+&lt;header class=&quot;hero&quot; id=&quot;top&quot;&gt;
+  &lt;div class=&quot;page&quot;&gt;
+    &lt;div class=&quot;hero-intro&quot;&gt;&lt;div&gt;&lt;div class=&quot;kick&quot;&gt;&lt;span&gt;市场营销&lt;/span&gt;&lt;i&gt;&lt;/i&gt;&lt;span&gt;营销策划&lt;/span&gt;&lt;i&gt;&lt;/i&gt;&lt;span&gt;活动策划&lt;/span&gt;&lt;i&gt;&lt;/i&gt;&lt;span&gt;私域运营&lt;/span&gt;&lt;/div&gt;
+    &lt;h1&gt;把陌生的人，&lt;br&gt;变成熟人，&lt;br&gt;&lt;em&gt;再变成客户。&lt;/em&gt;&lt;/h1&gt;
+    &lt;p class=&quot;sub&quot;&gt;让对方在决定之前先相信你——这是市场里最靠前、也最难的一段。内容、活动、私域，我把这条线串起来跑。&lt;/p&gt;&lt;/div&gt;
+      &lt;div class=&quot;marketing-mark&quot; aria-hidden=&quot;true&quot;&gt;
+        &lt;svg viewBox=&quot;0 0 272 160&quot; fill=&quot;none&quot;&gt;
+          &lt;path d=&quot;M30 42h212M30 77h212M30 112h212M30 138h212&quot; stroke=&quot;#ded4c8&quot; stroke-dasharray=&quot;3 5&quot;/&gt;
+          &lt;path d=&quot;M47 111h32v27H47zM100 91h32v47h-32zM153 66h32v72h-32zM206 42h32v96h-32z&quot; fill=&quot;#ebdbcf&quot;/&gt;
+          &lt;path class=&quot;marketing-trend&quot; d=&quot;M42 102l49-27 39 5 42-34 48-25&quot; pathLength=&quot;1&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;3&quot; stroke-linecap=&quot;round&quot; stroke-linejoin=&quot;round&quot;/&gt;
+          &lt;path d=&quot;m203 19 18 1-6 17&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;3&quot; stroke-linecap=&quot;round&quot; stroke-linejoin=&quot;round&quot;/&gt;
+          &lt;circle cx=&quot;91&quot; cy=&quot;75&quot; r=&quot;4&quot; fill=&quot;#fff&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;2&quot;/&gt;
+          &lt;circle cx=&quot;172&quot; cy=&quot;46&quot; r=&quot;4&quot; fill=&quot;#fff&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;2&quot;/&gt;
+        &lt;/svg&gt;
+      &lt;/div&gt;
+&lt;/div&gt;
+    &lt;div class=&quot;who&quot;&gt;
+      &lt;span&gt;〔姓名〕 &lt;b&gt;待补&lt;/b&gt;&lt;/span&gt;
+      &lt;span&gt;求职方向 &lt;b&gt;市场 / 营销策划 / 活动策划 / 私域运营&lt;/b&gt;&lt;/span&gt;
+      &lt;span&gt;意向城市 &lt;b&gt;上海&lt;/b&gt;&lt;/span&gt;
+    &lt;/div&gt;
+
+    &lt;div class=&quot;hero-body&quot;&gt;
+      &lt;div&gt;
+        &lt;div class=&quot;kpis&quot;&gt;
+          &lt;div class=&quot;kpi&quot;&gt;&lt;div class=&quot;n mono&quot; data-to=&quot;3&quot;&gt;0&lt;/div&gt;&lt;div class=&quot;c&quot;&gt;个家居项目 · 我负责市场端&lt;/div&gt;&lt;/div&gt;
+          &lt;div class=&quot;kpi&quot;&gt;&lt;div class=&quot;n mono&quot;&gt;&lt;span data-to=&quot;300&quot;&gt;0&lt;/span&gt; 万&lt;small&gt;+&lt;/small&gt;&lt;/div&gt;&lt;div class=&quot;c&quot;&gt;单盘最高项目成交&lt;/div&gt;&lt;/div&gt;
+          &lt;div class=&quot;kpi&quot;&gt;&lt;div class=&quot;n mono&quot;&gt;&lt;span data-to=&quot;1000&quot;&gt;0&lt;/span&gt;&lt;small&gt;+&lt;/small&gt;&lt;/div&gt;&lt;div class=&quot;c&quot;&gt;社群答疑（个人参与）&lt;/div&gt;&lt;/div&gt;
+          &lt;div class=&quot;kpi&quot;&gt;&lt;div class=&quot;n mono&quot;&gt;50–100&lt;/div&gt;&lt;div class=&quot;c&quot;&gt;人 / 场 · 独立交付亲子活动&lt;/div&gt;&lt;/div&gt;
+        &lt;/div&gt;
+      &lt;/div&gt;
+    &lt;/div&gt;
+
+    &lt;div class=&quot;tl&quot;&gt;
+      &lt;div class=&quot;tli&quot;&gt;&lt;span class=&quot;dot&quot;&gt;&lt;/span&gt;&lt;div&gt;&lt;div class=&quot;co&quot;&gt;今日头条&lt;/div&gt;&lt;div class=&quot;yr&quot;&gt;2020.03 — 2020.07&lt;/div&gt;&lt;div class=&quot;timeline-role&quot;&gt;创作者运营实习&lt;/div&gt;&lt;div class=&quot;ro&quot;&gt;头条之星校园计划 / 寻找最美劳动者&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;
+      &lt;div class=&quot;tli&quot;&gt;&lt;span class=&quot;dot&quot;&gt;&lt;/span&gt;&lt;div&gt;&lt;div class=&quot;co&quot;&gt;童创森邻&lt;/div&gt;&lt;div class=&quot;yr&quot;&gt;2024.04 — 2024.11&lt;/div&gt;&lt;div class=&quot;timeline-role&quot;&gt;亲子活动策划&lt;/div&gt;&lt;div class=&quot;ro&quot;&gt;户外研学 · 主题营地 · 单场 50–100 人&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;
+      &lt;div class=&quot;tli now&quot;&gt;&lt;span class=&quot;dot&quot;&gt;&lt;/span&gt;&lt;div&gt;&lt;div class=&quot;co&quot;&gt;玛格精品定制&lt;/div&gt;&lt;div class=&quot;yr&quot;&gt;2024.11 — 2026.09&lt;/div&gt;&lt;div class=&quot;timeline-role&quot;&gt;市场运营&lt;/div&gt;&lt;div class=&quot;ro&quot;&gt;市场 · 私域 · 活动 · 销售协同&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;
+    &lt;/div&gt;
+
+    &lt;div class=&quot;scrollhint&quot;&gt;&lt;i&gt;&lt;/i&gt;下面是我怎么做事：一条链路，三个案例&lt;/div&gt;
+  &lt;/div&gt;
+&lt;/header&gt;
+
+&lt;!-- ===== 02 方法 ===== --&gt;
+&lt;section class=&quot;sec&quot; id=&quot;m&quot;&gt;
+  &lt;div class=&quot;page&quot;&gt;
+    &lt;div class=&quot;sechd&quot;&gt;
+      &lt;span class=&quot;no&quot;&gt;02 / 方法&lt;/span&gt;
+      &lt;h2&gt;我做的事，是一条链路&lt;/h2&gt;
+      &lt;p&gt;市场工作不是“发海报、办活动”，而是一条从触达到转化的连续动作。六个节点，是我在每个项目里做的同一套事。点任一节点，看我在那一步具体做什么。&lt;/p&gt;
+    &lt;/div&gt;
+
+    &lt;div class=&quot;pipe&quot;&gt;
+      &lt;div class=&quot;prow&quot; id=&quot;prow&quot;&gt;
+        &lt;button class=&quot;pnode on&quot; data-k=&quot;0&quot; type=&quot;button&quot;&gt;&lt;span class=&quot;i&quot;&gt;01&lt;/span&gt;&lt;span class=&quot;t&quot;&gt;公域触达&lt;/span&gt;&lt;/button&gt;
+        &lt;button class=&quot;pnode&quot; data-k=&quot;1&quot; type=&quot;button&quot;&gt;&lt;span class=&quot;i&quot;&gt;02&lt;/span&gt;&lt;span class=&quot;t&quot;&gt;私域承接&lt;/span&gt;&lt;/button&gt;
+        &lt;button class=&quot;pnode&quot; data-k=&quot;2&quot; type=&quot;button&quot;&gt;&lt;span class=&quot;i&quot;&gt;03&lt;/span&gt;&lt;span class=&quot;t&quot;&gt;意向分层&lt;/span&gt;&lt;/button&gt;
+        &lt;button class=&quot;pnode&quot; data-k=&quot;3&quot; type=&quot;button&quot;&gt;&lt;span class=&quot;i&quot;&gt;04&lt;/span&gt;&lt;span class=&quot;t&quot;&gt;信任培育&lt;/span&gt;&lt;/button&gt;
+        &lt;button class=&quot;pnode&quot; data-k=&quot;4&quot; type=&quot;button&quot;&gt;&lt;span class=&quot;i&quot;&gt;05&lt;/span&gt;&lt;span class=&quot;t&quot;&gt;线下强验证&lt;/span&gt;&lt;/button&gt;
+        &lt;button class=&quot;pnode&quot; data-k=&quot;5&quot; type=&quot;button&quot;&gt;&lt;span class=&quot;i&quot;&gt;06&lt;/span&gt;&lt;span class=&quot;t&quot;&gt;销售转化&lt;/span&gt;&lt;/button&gt;
+      &lt;/div&gt;
+      &lt;div class=&quot;pcap&quot; id=&quot;pcap&quot;&gt;&lt;/div&gt;
+&lt;div class=&quot;pipeline-assets&quot;&gt;
+&lt;ul class=&quot;channel-logos&quot; aria-label=&quot;触达渠道&quot;&gt;
+  &lt;li&gt;&lt;span class=&quot;channel-icon channel-red&quot; aria-hidden=&quot;true&quot;&gt;小红书&lt;/span&gt;小红书&lt;/li&gt;
+  &lt;li&gt;&lt;span class=&quot;channel-icon channel-wechat&quot; aria-hidden=&quot;true&quot;&gt;&lt;svg viewBox=&quot;0 0 32 32&quot;&gt;&lt;path fill=&quot;white&quot; d=&quot;M13 5C7.5 5 3 8.6 3 13c0 2.4 1.2 4.5 3.3 6L5 22l4-2c1.2.4 2.4.6 4 .6h.2a7.6 7.6 0 0 1-.7-3.1c0-4.5 4.1-8.1 9.6-8.1.4 0 .8 0 1.2.1C21.5 6.8 17.6 5 13 5Z&quot;/&gt;&lt;path fill=&quot;white&quot; d=&quot;M22 11c4.7 0 8.5 3.1 8.5 7s-3.8 7-8.5 7c-1.2 0-2.4-.2-3.4-.6L15 26l.9-3c-1.5-1.3-2.4-3-2.4-5 0-3.9 3.8-7 8.5-7Z&quot;/&gt;&lt;path stroke=&quot;#17864d&quot; stroke-width=&quot;2.2&quot; stroke-linecap=&quot;round&quot; d=&quot;M9.8 11h.1m6.3 0h.1m3.1 5.6h.1m5.2 0h.1&quot;/&gt;&lt;/svg&gt;&lt;/span&gt;微信群聊&lt;/li&gt;
+  &lt;li&gt;&lt;span class=&quot;channel-icon channel-video&quot; aria-hidden=&quot;true&quot;&gt;&lt;svg viewBox=&quot;0 0 32 32&quot;&gt;&lt;path d=&quot;M15.6 16c-2.4-4.5-3.4-7-6-7-2.4 0-3.8 2.3-3.8 5.3 0 4.3 1.8 7.9 4 7.9 2.5 0 4.2-3.1 6-6.2 2.6-4.5 4.5-7 7-7 2.3 0 3.8 2.3 3.8 5.3 0 4.3-1.7 7.9-3.9 7.9-2.4 0-4-2.7-6.2-6.2&quot; fill=&quot;none&quot; stroke=&quot;white&quot; stroke-width=&quot;2.3&quot; stroke-linecap=&quot;round&quot;/&gt;&lt;/svg&gt;&lt;/span&gt;视频号&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;figure class=&quot;pipeline-figure&quot; data-step=&quot;1&quot;&gt;&lt;img src=&quot;assets/fb9d64a0a5d24603a1003bf9.png&quot; width=&quot;3040&quot; height=&quot;736&quot; alt=&quot;润府设计分享群&quot;&gt;&lt;figcaption&gt;润府设计分享群&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;figure class=&quot;pipeline-figure&quot; data-step=&quot;2&quot;&gt;&lt;img src=&quot;assets/27adaba9af6abd5ed9996cdb.png&quot; width=&quot;2048&quot; height=&quot;1120&quot; alt=&quot;润府业主全屋定制需求调研&quot;&gt;&lt;figcaption&gt;润府业主全屋定制需求调研&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;figure class=&quot;pipeline-figure&quot; data-step=&quot;3&quot;&gt;&lt;img src=&quot;assets/359948411a70429328740567.png&quot; width=&quot;1138&quot; height=&quot;501&quot; alt=&quot;客户好评汇总&quot;&gt;&lt;figcaption&gt;客户好评汇总&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;figure class=&quot;pipeline-figure&quot; data-step=&quot;4&quot;&gt;&lt;img src=&quot;assets/5c7408b0acf3011dc76a9004.png&quot; width=&quot;481&quot; height=&quot;416&quot; alt=&quot;润府开工现场&quot;&gt;&lt;figcaption&gt;润府开工现场&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;figure class=&quot;pipeline-figure&quot; data-step=&quot;5&quot;&gt;&lt;img src=&quot;assets/86914a64d47822107e84f223.png&quot; width=&quot;1319&quot; height=&quot;423&quot; alt=&quot;润府订单与收款记录&quot;&gt;&lt;figcaption&gt;润府订单与收款记录&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;/div&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+&lt;/section&gt;
+
+&lt;!-- ===== 03 旗舰案例 ===== --&gt;
+&lt;section class=&quot;case&quot; id=&quot;c1&quot;&gt;
+  &lt;div class=&quot;page&quot;&gt;
+    &lt;div class=&quot;sechd&quot;&gt;
+      &lt;span class=&quot;no&quot;&gt;03 / 项目案例 · 家居行业&lt;/span&gt;
+      &lt;h2&gt;润府：目标 200 万，&lt;br&gt;做到 300 万+&lt;/h2&gt;
+      &lt;p&gt;家居行业的项目案例。从目标到结果完整闭环，我把它拆成四段：情境、判断、动作、结果。&lt;/p&gt;
+    &lt;/div&gt;
+
+    &lt;div class=&quot;case-grid&quot;&gt;
+      &lt;div class=&quot;bside&quot; id=&quot;bside&quot;&gt;
+        &lt;div class=&quot;bside-l mono&quot;&gt;CASE&lt;/div&gt;
+        &lt;button class=&quot;bpill on&quot; data-b=&quot;0&quot; type=&quot;button&quot;&gt;&lt;span class=&quot;k&quot;&gt;01&lt;/span&gt;情境&lt;/button&gt;
+        &lt;button class=&quot;bpill&quot; data-b=&quot;1&quot; type=&quot;button&quot;&gt;&lt;span class=&quot;k&quot;&gt;02&lt;/span&gt;判断&lt;/button&gt;
+        &lt;button class=&quot;bpill&quot; data-b=&quot;2&quot; type=&quot;button&quot;&gt;&lt;span class=&quot;k&quot;&gt;03&lt;/span&gt;动作&lt;/button&gt;
+        &lt;button class=&quot;bpill&quot; data-b=&quot;3&quot; type=&quot;button&quot;&gt;&lt;span class=&quot;k&quot;&gt;04&lt;/span&gt;结果&lt;/button&gt;
+      &lt;/div&gt;
+
+      &lt;div id=&quot;bwrap&quot;&gt;
+        &lt;div class=&quot;blk&quot; id=&quot;b0&quot;&gt;
+          &lt;h3&gt;&lt;span&gt;01&lt;/span&gt;情境&lt;/h3&gt;&lt;div class=&quot;context-layout&quot;&gt;&lt;div&gt;
+          &lt;p class=&quot;lead&quot;&gt;润府是改善型盘。来看房的业主大多已经对比过别的品牌，不缺信息，缺的是“我家到底能做成什么样”的确定感。&lt;/p&gt;
+          &lt;p class=&quot;body&quot;&gt;销售目标 200 万。团队三条线：我做市场，销售负责跟进，设计师负责方案与落地。我负责把前一段的人，带到后一段。&lt;/p&gt;
+          &lt;div class=&quot;meta&quot;&gt;&lt;span&gt;项目类型 &lt;b&gt;改善型住宅&lt;/b&gt;&lt;/span&gt;&lt;span&gt;目标 &lt;b&gt;200 万&lt;/b&gt;&lt;/span&gt;&lt;span&gt;我的角色 &lt;b&gt;市场负责人&lt;/b&gt;&lt;/span&gt;&lt;span&gt;协同 &lt;b&gt;销售 · 设计师&lt;/b&gt;&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;
+          &lt;figure class=&quot;context-figure&quot;&gt;
+            &lt;button class=&quot;action-evidence context-image&quot; type=&quot;button&quot; aria-label=&quot;放大查看润府 C1 户型图&quot;&gt;
+              &lt;img src=&quot;assets/49dc6b1ffb0d0e34226b168e.svg&quot; width=&quot;1024&quot; height=&quot;745&quot; alt=&quot;润府 C1 户型 146 平方米平面布局图&quot; loading=&quot;lazy&quot;&gt;
+              &lt;span&gt;放大查看&lt;/span&gt;
+            &lt;/button&gt;
+            &lt;figcaption&gt;润府 C1 户型 · 146㎡ · 平面布局&lt;/figcaption&gt;
+          &lt;/figure&gt;
+&lt;/div&gt;
+        &lt;/div&gt;
+
+        &lt;div class=&quot;blk&quot; id=&quot;b1&quot;&gt;
+          &lt;h3&gt;&lt;span&gt;02&lt;/span&gt;判断&lt;/h3&gt;
+          &lt;p class=&quot;lead&quot;&gt;既然业主不缺信息，我就不该再往“多发几张海报”上加码。我把两个渠道分工：小红书让人看见“同户型能做成什么样”，社群让人相信“我们做得出来”。&lt;/p&gt;
+          &lt;p class=&quot;body&quot;&gt;小红书只做同户型的多风格呈现——同一个户型，给几种可落地的方案，先让人找到自己那一版。社群只发生图实景与工艺细节，守住高端调性，不谈价格、不做促销；按意向分层，只对有意向的人做小范围邀约，把到场的人交给销售跟进。&lt;/p&gt;
+          &lt;div class=&quot;meta&quot;&gt;&lt;span&gt;放弃 &lt;b&gt;大促式种草&lt;/b&gt;&lt;/span&gt;&lt;span&gt;押注 &lt;b&gt;同户型风格对照 · 实景工艺&lt;/b&gt;&lt;/span&gt;&lt;span&gt;依据 &lt;b&gt;业主对比过 3 家以上品牌&lt;/b&gt;&lt;/span&gt;&lt;/div&gt;
+        &lt;div class=&quot;decision-evidence&quot;&gt;
+      &lt;figure class=&quot;decision-card&quot;&gt;
+        &lt;button class=&quot;decision-image action-evidence&quot; type=&quot;button&quot; aria-label=&quot;放大查看小红书 · 同户型方案展示&quot;&gt;
+          &lt;img src=&quot;assets/f7a75273136b05462a2b18b2.jpg&quot; width=&quot;828&quot; height=&quot;1792&quot; alt=&quot;小红书笔记展示华润润府 146 平方米户型的海派轻奢方案&quot; loading=&quot;lazy&quot;&gt;
+          &lt;span&gt;放大查看&lt;/span&gt;
+        &lt;/button&gt;
+        &lt;figcaption&gt;小红书 · 同户型方案展示&lt;/figcaption&gt;
+        &lt;a href=&quot;https://www.xiaohongshu.com/discovery/item/68956cd9000000000500af58?app_platform=ios&amp;amp;app_version=9.57&amp;amp;share_from_user_hidden=true&amp;amp;xsec_source=app_share&amp;amp;type=normal&amp;amp;xsec_token=CB61mEorlodvaAmAAcQ-5ZnXGyHzTu2GXC344WCmkuDE8=&amp;amp;author_share=1&amp;amp;commentAnchorType=1&amp;amp;xhsshare=WeixinSession&amp;amp;shareRedId=ODdIQTdKNDs2NzUyOTgwNjY1OTk0Oj9N&amp;amp;apptime=1796813558&amp;amp;share_id=4f2c17f88f544c55a6abe6b0a77624a5&amp;amp;track_code=A1xNsN1RVen&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;查看小红书原文 &lt;span aria-hidden=&quot;true&quot;&gt;↗&lt;/span&gt;&lt;/a&gt;
+      &lt;/figure&gt;
+      &lt;figure class=&quot;decision-card&quot;&gt;
+        &lt;button class=&quot;decision-image action-evidence&quot; type=&quot;button&quot; aria-label=&quot;放大查看微信群 · 工地实拍与工艺细节&quot;&gt;
+          &lt;img src=&quot;assets/b13fcac5590cad0348eba435.png&quot; width=&quot;587&quot; height=&quot;805&quot; alt=&quot;润府设计群里分享工地实拍和石膏板、地面及柜体保护细节&quot; loading=&quot;lazy&quot;&gt;
+          &lt;span&gt;放大查看&lt;/span&gt;
+        &lt;/button&gt;
+        &lt;figcaption&gt;微信群 · 工地实拍与工艺细节&lt;/figcaption&gt;
+        
+      &lt;/figure&gt;
+      &lt;figure class=&quot;decision-card&quot;&gt;
+        &lt;button class=&quot;decision-image action-evidence&quot; type=&quot;button&quot; aria-label=&quot;放大查看微信群 · 成交案例分享&quot;&gt;
+          &lt;img src=&quot;assets/adaf7d8a0efb2924ea168deb.png&quot; width=&quot;581&quot; height=&quot;832&quot; alt=&quot;润府设计群分享 177 平方米户型的全案设计成交案例&quot; loading=&quot;lazy&quot;&gt;
+          &lt;span&gt;放大查看&lt;/span&gt;
+        &lt;/button&gt;
+        &lt;figcaption&gt;微信群 · 成交案例分享&lt;/figcaption&gt;
+      &lt;/figure&gt;&lt;/div&gt;
+&lt;/div&gt;
+
+        &lt;div class=&quot;blk&quot; id=&quot;b2&quot;&gt;
+          &lt;h3&gt;&lt;span&gt;03&lt;/span&gt;动作&lt;/h3&gt;
+          &lt;p class=&quot;lead&quot;&gt;五个动作，每一个都对应链路里的一段。&lt;/p&gt;
+          &lt;div class=&quot;acts&quot;&gt;
+            &lt;div class=&quot;act&quot;&gt;&lt;div class=&quot;public-channel-evidence&quot;&gt;&lt;figure&gt;
+      &lt;button type=&quot;button&quot; class=&quot;pic action-evidence&quot; aria-label=&quot;放大查看小红书 · 两个账号&quot;&gt;
+        &lt;img src=&quot;assets/20fe8258e9ac9431f932e9c2.svg&quot; width=&quot;1643&quot; height=&quot;1640&quot; alt=&quot;左为上海别墅木作账号的润府笔记，右为上海玛格全案设计账号主页&quot; loading=&quot;lazy&quot;&gt;
+      &lt;/button&gt;
+      &lt;figcaption&gt;小红书 · 两个账号&lt;/figcaption&gt;
+    &lt;/figure&gt;&lt;figure&gt;
+      &lt;button type=&quot;button&quot; class=&quot;pic action-evidence&quot; aria-label=&quot;放大查看微信 · 视频号与服务号&quot;&gt;
+        &lt;img src=&quot;assets/c07f5c1c168b5a762620eac9.svg&quot; width=&quot;1596&quot; height=&quot;1640&quot; alt=&quot;左为上海玛格精品定制视频号主页，右为上海玛格精品全屋定制微信服务号主页&quot; loading=&quot;lazy&quot;&gt;
+      &lt;/button&gt;
+      &lt;figcaption&gt;微信 · 视频号与服务号&lt;/figcaption&gt;
+    &lt;/figure&gt;&lt;/div&gt;
+&lt;div class=&quot;tx&quot;&gt;&lt;b&gt;公域宣传&lt;/b&gt;&lt;em&gt;小红书：同户型方案 · 视频号与微信服务号：案例与工艺&lt;/em&gt;&lt;/div&gt;&lt;/div&gt;
+            &lt;div class=&quot;act&quot;&gt;&lt;button type=&quot;button&quot; class=&quot;pic action-evidence&quot; aria-label=&quot;放大查看社群沉淀：金数据表单后台&quot;&gt;&lt;img src=&quot;assets/cb7ed6aa8dea47d65cef10b0.png&quot; alt=&quot;社群沉淀：金数据表单后台&quot; loading=&quot;lazy&quot;&gt;&lt;/button&gt;&lt;div class=&quot;tx&quot;&gt;&lt;b&gt;社群沉淀&lt;/b&gt;&lt;em&gt;按来源与意向打标签，分层触达&lt;/em&gt;&lt;/div&gt;&lt;/div&gt;
+            &lt;div class=&quot;act&quot;&gt;&lt;button type=&quot;button&quot; class=&quot;pic action-evidence&quot; aria-label=&quot;放大查看需求收集：从左至右为基本信息、装修计划和服务需求&quot;&gt;&lt;img src=&quot;assets/855914484e0fba718467ca35.svg&quot; alt=&quot;需求收集：从左至右为基本信息、装修计划和服务需求&quot; loading=&quot;lazy&quot;&gt;&lt;/button&gt;&lt;div class=&quot;tx&quot;&gt;&lt;b&gt;需求收集&lt;/b&gt;&lt;em&gt;户型 / 预算 / 风格 / 决策阶段&lt;/em&gt;&lt;/div&gt;&lt;/div&gt;
+            &lt;div class=&quot;act&quot;&gt;
+  &lt;div class=&quot;public-channel-evidence referral-evidence&quot;&gt;&lt;figure&gt;&lt;button type=&quot;button&quot; class=&quot;pic action-evidence&quot; aria-label=&quot;放大查看裂变与活动海报&quot;&gt;
+    &lt;img src=&quot;assets/622c20c5055073a0326e5b83.svg&quot; alt=&quot;左：玛格与润府邻里见面会邀请函。右：MACIO CASA 直播预告。&quot; loading=&quot;lazy&quot;&gt;
+  &lt;/button&gt;&lt;figcaption&gt;邻里见面会 · 社群直播预告&lt;/figcaption&gt;&lt;/figure&gt;&lt;figure&gt;&lt;button type=&quot;button&quot; class=&quot;pic action-evidence&quot; aria-label=&quot;放大查看转介绍活动海报&quot;&gt;
+  &lt;img src=&quot;assets/cf8b1ed489c98618e8c16d84.svg&quot; width=&quot;1581&quot; height=&quot;1440&quot; alt=&quot;左为润府邻里互荐海报，右为老客户介绍礼海报&quot; loading=&quot;lazy&quot;&gt;
+&lt;/button&gt;&lt;figcaption&gt;润府邻里互荐 · 老客户介绍礼&lt;/figcaption&gt;&lt;/figure&gt;&lt;/div&gt;
+  &lt;div class=&quot;tx&quot;&gt;&lt;b&gt;裂变与活动&lt;/b&gt;&lt;em&gt;社群裂变直播＋线下信任培育&lt;/em&gt;&lt;/div&gt;
+&lt;/div&gt;
+            &lt;div class=&quot;act&quot;&gt;&lt;button type=&quot;button&quot; class=&quot;pic action-evidence&quot; aria-label=&quot;放大查看销售跟进：大华客户跟进记录&quot;&gt;&lt;img src=&quot;assets/3925dcf0d87201389310cec3.png&quot; alt=&quot;销售跟进：大华客户跟进记录&quot; loading=&quot;lazy&quot;&gt;&lt;/button&gt;&lt;div class=&quot;tx&quot;&gt;&lt;b&gt;销售跟进&lt;/b&gt;&lt;em&gt;我协同，销售主责&lt;/em&gt;&lt;/div&gt;&lt;/div&gt;
+          &lt;/div&gt;
+        &lt;/div&gt;
+
+        &lt;div class=&quot;blk&quot; id=&quot;b3&quot;&gt;
+          &lt;h3&gt;&lt;span&gt;04&lt;/span&gt;结果&lt;/h3&gt;
+          &lt;div class=&quot;res&quot;&gt;
+            &lt;div&gt;&lt;div class=&quot;big mono&quot;&gt;&lt;span data-to=&quot;300&quot;&gt;0&lt;/span&gt; 万&lt;small&gt;+&lt;/small&gt;&lt;/div&gt;&lt;div class=&quot;lab&quot;&gt;项目成交额&lt;/div&gt;&lt;span class=&quot;cal&quot;&gt;口径：楼盘项目成交，团队成果&lt;br&gt;角色：市场负责人（销售 / 设计师协同）&lt;/span&gt;&lt;/div&gt;
+            &lt;div&gt;&lt;div class=&quot;big mono&quot;&gt;150&lt;small&gt;%&lt;/small&gt;+&lt;/div&gt;&lt;div class=&quot;lab&quot;&gt;目标完成率&lt;/div&gt;&lt;span class=&quot;cal&quot;&gt;目标 200 万 · 按项目统计口径&lt;/span&gt;&lt;/div&gt;
+            &lt;div&gt;&lt;div class=&quot;big mono&quot;&gt;3&lt;small&gt; 条线&lt;/small&gt;&lt;/div&gt;&lt;div class=&quot;lab&quot;&gt;市场 / 销售 / 设计师&lt;/div&gt;&lt;span class=&quot;cal&quot;&gt;我负责市场端全流程&lt;/span&gt;&lt;/div&gt;
+          &lt;/div&gt;
+          &lt;p class=&quot;review&quot;&gt;&lt;b&gt;复盘：&lt;/b&gt;现在回看，最大的变量是到场率而不是内容量。内容已经把意向养起来了，但样板间邀约集中在周末，撞期严重，一部分人没约上。如果重做，我会把邀约拆成工作日小场，提前三天锁定。&lt;/p&gt;
+        &lt;/div&gt;
+      &lt;/div&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+&lt;/section&gt;
+
+&lt;!-- ===== 04 私域 ===== --&gt;
+&lt;section class=&quot;sec&quot; id=&quot;c2&quot;&gt;
+  &lt;div class=&quot;page&quot;&gt;
+    &lt;div class=&quot;sechd&quot;&gt;
+      &lt;span class=&quot;no&quot;&gt;04 / 私域运营&lt;/span&gt;
+      &lt;h2&gt;私域运营，我跑过三种场景&lt;/h2&gt;
+      &lt;p&gt;高客单转化、精准获客、用户激活——目标不同，做法也不同，但底层是同一件事：把人留在自己的池子里，再往前推一步。点标签切换。&lt;/p&gt;
+    &lt;/div&gt;
+
+    &lt;div class=&quot;sw&quot; id=&quot;sw&quot;&gt;
+      &lt;button class=&quot;on&quot; data-p=&quot;0&quot; type=&quot;button&quot;&gt;高端家居 · 高客单转化&lt;/button&gt;
+      &lt;button data-p=&quot;1&quot; type=&quot;button&quot;&gt;亲子活动 · 精准获客&lt;/button&gt;
+      &lt;button data-p=&quot;2&quot; type=&quot;button&quot;&gt;创作者运营 · 用户激活&lt;/button&gt;
+    &lt;/div&gt;
+
+    &lt;div class=&quot;swwrap&quot;&gt;
+      &lt;div class=&quot;swmain&quot; id=&quot;swmain&quot;&gt;&lt;/div&gt;
+      &lt;div class=&quot;ladder&quot; id=&quot;swside&quot;&gt;&lt;/div&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+&lt;/section&gt;
+
+&lt;!-- ===== 05 证据墙 ===== --&gt;
+&lt;section class=&quot;sec&quot; id=&quot;ev&quot;&gt;
+  &lt;div class=&quot;page&quot;&gt;
+    &lt;div class=&quot;sechd&quot;&gt;
+      &lt;span class=&quot;no&quot;&gt;05 / 图文设计&lt;/span&gt;
+      &lt;h2&gt;图文设计，我自己做&lt;/h2&gt;
+      &lt;p&gt;小红书做同户型的多风格设计呈现，公众号与社群用实景和工艺讲细节；海报、线下物料，也都是我自己动手。&lt;/p&gt;
+    &lt;/div&gt;
+
+    &lt;div class=&quot;wall&quot;&gt;
+      &lt;div class=&quot;datacard&quot;&gt;
+        &lt;div class=&quot;dc-hd&quot;&gt;&lt;span&gt;小红书笔记数据&lt;/span&gt;&lt;span class=&quot;mono&quot;&gt;单篇&lt;/span&gt;&lt;/div&gt;
+        &lt;figure class=&quot;metrics-evidence&quot;&gt;
+          &lt;img src=&quot;assets/b0d8f38531d10ce7311aa600.jpg&quot; width=&quot;828&quot; height=&quot;1792&quot; alt=&quot;小红书笔记分析后台截图：曝光 72,343，观看 12,652，封面点击率 17.2%，互动率 4.3%，平均观看 37.8 秒，涨粉 7。&quot; loading=&quot;lazy&quot;&gt;
+        &lt;/figure&gt;
+        &lt;div class=&quot;dc-ft&quot;&gt;封面点击率 17.2%，说明选题与封面是有效的；观看 12,652 而涨粉仅 7，说明内容留人但没给关注理由。&lt;b&gt;下一步：测试主体展现与标题的强关联，并在结尾补一句“关注看更多同小区案例”。&lt;/b&gt;
+          &lt;div class=&quot;mini&quot;&gt;&lt;span&gt;赞 173&lt;/span&gt;&lt;span&gt;评 4&lt;/span&gt;&lt;span&gt;藏 176&lt;/span&gt;&lt;span&gt;分享 60&lt;/span&gt;&lt;span&gt;引用 0&lt;/span&gt;&lt;/div&gt;
+        &lt;/div&gt;
+      &lt;/div&gt;
+
+      &lt;div&gt;
+        &lt;section class=&quot;xhs-works&quot; aria-labelledby=&quot;xhs-works-title&quot;&gt;
+      &lt;h3 id=&quot;xhs-works-title&quot;&gt;小红书精选笔记&lt;/h3&gt;
+      &lt;section class=&quot;xhs-account&quot;&gt;
+      &lt;h4&gt;上海玛格全案设计&lt;span class=&quot;xhs-account-description&quot;&gt;定制干货赋能，沉淀精准业主&lt;/span&gt;&lt;/h4&gt;
+      &lt;p&gt;小红书号 49329428966&lt;/p&gt;
+      &lt;ul&gt;&lt;li&gt;
+          &lt;a href=&quot;https://www.xiaohongshu.com/explore/67b31acb000000001801980f?xsec_token=ABi3OVwG_UI3gqzG-N3oejAYmBEiDl75DZ7ee6pXViTHY=&amp;amp;xsec_source=pc_search&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;
+            &lt;span&gt;小户型实现衣帽间自由，4㎡衣帽间附尺寸&lt;/span&gt;&lt;small&gt;360 赞 &lt;span aria-hidden=&quot;true&quot;&gt;↗&lt;/span&gt;&lt;/small&gt;
+          &lt;/a&gt;
+        &lt;/li&gt;&lt;li&gt;
+          &lt;a href=&quot;https://www.xiaohongshu.com/explore/67b87ea4000000000e006828?xsec_token=ABhwWSNiWP7Dg6mkybSTzgjbm0YMnNzBUmtE7TIGZpEvY=&amp;amp;xsec_source=pc_search&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;
+            &lt;span&gt;8㎡儿童房这样装，美观又实用✨&lt;/span&gt;&lt;small&gt;307 赞 &lt;span aria-hidden=&quot;true&quot;&gt;↗&lt;/span&gt;&lt;/small&gt;
+          &lt;/a&gt;
+        &lt;/li&gt;&lt;/ul&gt;
+    &lt;/section&gt;&lt;section class=&quot;xhs-account&quot;&gt;
+      &lt;h4&gt;上海别墅木作｜精装房设计&lt;span class=&quot;xhs-account-description&quot;&gt;绑定楼盘实景，承接精装导流&lt;/span&gt;&lt;/h4&gt;
+      &lt;p&gt;小红书号 6195407035&lt;/p&gt;
+      &lt;ul&gt;&lt;li&gt;
+          &lt;a href=&quot;https://www.xiaohongshu.com/explore/685b8ed1000000000d027ed3?xsec_token=AB_8v-pulQWhFOrc-KVK0RdP4uRdKDUFYXtRolW_tyBpU=&amp;amp;xsec_source=pc_search&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;
+            &lt;span&gt;精装房吊顶改造｜看完想把家里拆了重装🔨&lt;/span&gt;&lt;small&gt;44 赞 &lt;span aria-hidden=&quot;true&quot;&gt;↗&lt;/span&gt;&lt;/small&gt;
+          &lt;/a&gt;
+        &lt;/li&gt;&lt;li&gt;
+          &lt;a href=&quot;https://www.xiaohongshu.com/explore/6914495b00000000070204c5?xsec_token=ABATmlZfDb9MbqBNpLwfeKaNQPKrv5xB8IslvZViLVHmI=&amp;amp;xsec_source=pc_search&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;
+            &lt;span&gt;华润润府验房｜网传vs实景，92处问题需处理&lt;/span&gt;&lt;small&gt;43 赞 &lt;span aria-hidden=&quot;true&quot;&gt;↗&lt;/span&gt;&lt;/small&gt;
+          &lt;/a&gt;
+        &lt;/li&gt;&lt;/ul&gt;
+    &lt;/section&gt;
+      &lt;p class=&quot;xhs-help&quot;&gt;如果原文链接失效，可用小红书号找到账号，再按笔记标题搜索。&lt;/p&gt;
+    &lt;/section&gt;
+        &lt;div class=&quot;gal-hd&quot;&gt;&lt;span&gt;作品廊 · 横向浏览，点击打开作品&lt;/span&gt;&lt;span class=&quot;mono&quot;&gt;07 件&lt;/span&gt;&lt;/div&gt;
+        &lt;div class=&quot;gal&quot; id=&quot;gal&quot;&gt;&lt;/div&gt;
+        &lt;div class=&quot;tools&quot;&gt;&lt;span&gt;Canva 可画&lt;/span&gt;&lt;span&gt;稿定设计&lt;/span&gt;&lt;span&gt;醒图&lt;/span&gt;&lt;span&gt;剪映&lt;/span&gt;&lt;span&gt;Excel&lt;/span&gt;&lt;span style=&quot;color:#9AA09B&quot;&gt;— 工具只是工具，作品在上面&lt;/span&gt;&lt;/div&gt;
+      &lt;/div&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+&lt;/section&gt;
+
+&lt;!-- ===== 07 联系 ===== --&gt;
+&lt;section class=&quot;contact&quot; id=&quot;ct&quot;&gt;
+  &lt;div class=&quot;page&quot;&gt;
+    &lt;div class=&quot;cgrid&quot;&gt;
+      &lt;div&gt;
+        &lt;h2&gt;如果你在找一个&lt;br&gt;懂市场、也能把活动落地的人&lt;/h2&gt;
+        &lt;p class=&quot;p&quot;&gt;我在上海，看市场、营销策划、活动策划与私域运营方向的机会，行业不限。作品集里的项目都可以聊细节。&lt;/p&gt;
+        &lt;div class=&quot;clist&quot;&gt;&lt;div class=&quot;cli&quot;&gt;&lt;span class=&quot;k&quot;&gt;微信&lt;/span&gt;&lt;span class=&quot;v&quot;&gt;zyq526199&lt;/span&gt;&lt;button class=&quot;contact-copy&quot; type=&quot;button&quot; aria-label=&quot;复制微信&quot; data-copy=&quot;zyq526199&quot;&gt;复制&lt;/button&gt;&lt;/div&gt;
+&lt;div class=&quot;cli&quot;&gt;&lt;span class=&quot;k&quot;&gt;电话&lt;/span&gt;&lt;span class=&quot;v&quot;&gt;&lt;a href=&quot;tel:+8617590197096&quot;&gt;17590197096&lt;/a&gt;&lt;/span&gt;&lt;button class=&quot;contact-copy&quot; type=&quot;button&quot; aria-label=&quot;复制电话&quot; data-copy=&quot;17590197096&quot;&gt;复制&lt;/button&gt;&lt;/div&gt;
+&lt;div class=&quot;cli&quot;&gt;&lt;span class=&quot;k&quot;&gt;邮箱&lt;/span&gt;&lt;span class=&quot;v&quot;&gt;&lt;a href=&quot;mailto:1985854816@qq.com&quot;&gt;1985854816@qq.com&lt;/a&gt;&lt;/span&gt;&lt;button class=&quot;contact-copy&quot; type=&quot;button&quot; aria-label=&quot;复制邮箱&quot; data-copy=&quot;1985854816@qq.com&quot;&gt;复制&lt;/button&gt;&lt;/div&gt;
+&lt;div class=&quot;cli&quot;&gt;&lt;span class=&quot;k&quot;&gt;城市&lt;/span&gt;&lt;span class=&quot;v&quot;&gt;上海&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;p class=&quot;contact-status&quot; role=&quot;status&quot;&gt;&lt;/p&gt;
+        &lt;div class=&quot;backrow&quot;&gt;
+          &lt;a class=&quot;btn pine&quot; href=&quot;#top&quot;&gt;回到开头&lt;/a&gt;
+          &lt;a class=&quot;btn&quot; href=&quot;#c1&quot;&gt;重看这个案例&lt;/a&gt;
+        &lt;/div&gt;
+      &lt;/div&gt;
+      &lt;figure class=&quot;contact-qr&quot;&gt;&lt;img src=&quot;assets/80b3a50fa6e9651075c83b2e.jpg&quot; width=&quot;473&quot; height=&quot;466&quot; alt=&quot;张雅倩的微信二维码&quot;&gt;&lt;figcaption&gt;微信扫码&lt;/figcaption&gt;&lt;/figure&gt;
+    &lt;/div&gt;
+    &lt;footer&gt;
+      &lt;span&gt;市场 · 营销策划作品集 · 2026&lt;/span&gt;
+      
+    &lt;/footer&gt;
+  &lt;/div&gt;
+&lt;/section&gt;
+
+&lt;button class=&quot;fab&quot; id=&quot;fab&quot; type=&quot;button&quot;&gt;&lt;span class=&quot;d&quot;&gt;&lt;/span&gt;显示待补素材位&lt;/button&gt;
+
+&lt;div class=&quot;drawer&quot; id=&quot;drawer&quot;&gt;
+  &lt;div class=&quot;dbox&quot;&gt;
+    &lt;div class=&quot;hd&quot;&gt;&lt;b id=&quot;dt&quot;&gt;作品&lt;/b&gt;&lt;button class=&quot;x&quot; id=&quot;dx&quot; type=&quot;button&quot; aria-label=&quot;关闭&quot;&gt;×&lt;/button&gt;&lt;/div&gt;
+    &lt;div class=&quot;img&quot;&gt;&lt;span id=&quot;di&quot;&gt;原图待补&lt;/span&gt;&lt;/div&gt;
+    &lt;div class=&quot;ft&quot; id=&quot;df&quot;&gt;&lt;/div&gt;
+  &lt;/div&gt;
+&lt;/div&gt;
+&lt;div id=&quot;toast&quot; role=&quot;status&quot; aria-live=&quot;polite&quot;&gt;&lt;/div&gt;
+
+&lt;script&gt;
+(function(){
+  /* 链路 */
+  var PIPE=[
+    [&#x27;公域触达&#x27;,&#x27;小红书、公众号、视频号、社区公告位同题发布，先把人聚到一个入口。&#x27;,&#x27;内容日历 · 封面与图文模板&#x27;],
+    [&#x27;私域承接&#x27;,&#x27;公域来的人统一进楼盘社群或个人微信，备注来源与意向标签，避免“来了就散”。&#x27;,&#x27;社群 SOP · 欢迎语 · 来源标签&#x27;],
+    [&#x27;意向分层&#x27;,&#x27;按咨询频次、预算区间、决策阶段分 A/B/C，决定谁该被 1v1 邀约、谁只需要内容。&#x27;,&#x27;客户需求表 · 跟进优先级&#x27;],
+    [&#x27;信任培育&#x27;,&#x27;持续给真实案例、工艺细节、业主反馈，把“再看看”变成“想约一次”。&#x27;,&#x27;案例卡 · 社群直播 · 问答库&#x27;],
+    [&#x27;线下强验证&#x27;,&#x27;样板间与现场活动，验证落地效果与设计师是否合拍——这是高客单最难替代的一步。&#x27;,&#x27;邀约名单 · 现场动线 · 物料&#x27;],
+    [&#x27;销售转化&#x27;,&#x27;销售主责跟进，我持续用社群与内容托住意向，最后一起复盘各触点。&#x27;,&#x27;跟进记录 · 成交归因表&#x27;]
+  ];
+  var pcap=document.getElementById(&#x27;pcap&#x27;);
+  var pnodes=[].slice.call(document.querySelectorAll(&#x27;.pnode&#x27;));
+  function showPipe(i){
+    pnodes.forEach(function(n,k){n.classList.toggle(&#x27;on&#x27;,k===i);});
+    var d=PIPE[i];
+    pcap.innerHTML=&#x27;&lt;b&gt;&#x27;+d[0]+&#x27;&lt;/b&gt;&lt;p&gt;&#x27;+d[1]+&#x27;&lt;/p&gt;&lt;p class=&quot;out&quot;&gt;交付：&#x27;+d[2]+&#x27;&lt;/p&gt;&#x27;;
+  }
+  pnodes.forEach(function(n){n.addEventListener(&#x27;click&#x27;,function(){showPipe(+n.dataset.k);});});
+  showPipe(0);
+
+  /* 私域三场景 */
+  var SCEN=[
+    {
+      panel:&quot;\n&lt;div class=\&quot;marketing-scene\&quot;&gt;\n  &lt;h3&gt;高端家居 · 业主社群转化&lt;/h3&gt;\n  &lt;section class=\&quot;scene-block\&quot; aria-label=\&quot;润府项目结果\&quot;&gt;\n    &lt;h4&gt;润府项目结果&lt;/h4&gt;\n    &lt;dl class=\&quot;scene-metrics\&quot;&gt;\n      &lt;div&gt;&lt;dt&gt;项目成交额&lt;/dt&gt;&lt;dd&gt;300 万+&lt;/dd&gt;&lt;/div&gt;\n      &lt;div&gt;&lt;dt&gt;项目销售目标&lt;/dt&gt;&lt;dd&gt;200 万&lt;/dd&gt;&lt;/div&gt;\n      &lt;div&gt;&lt;dt&gt;项目转化来自社群&lt;/dt&gt;&lt;dd&gt;83%&lt;/dd&gt;&lt;/div&gt;\n    &lt;/dl&gt;\n  &lt;/section&gt;\n  &lt;section class=\&quot;scene-block\&quot; aria-label=\&quot;我的营销职责\&quot;&gt;\n    &lt;h4&gt;我的营销职责&lt;/h4&gt;\n    &lt;p&gt;&lt;strong&gt;负责楼盘项目市场端，从内容获客推进到销售交接。&lt;/strong&gt; 策划户型内容，把咨询承接到业主群。用同户型方案、工艺实拍和成交案例建立信任，分层邀约样板间或线下活动，将高意向客户及需求信息交给销售跟进。&lt;/p&gt;\n    &lt;ol class=\&quot;scene-steps\&quot;&gt;&lt;li&gt;内容获客&lt;/li&gt;&lt;li&gt;社群承接&lt;/li&gt;&lt;li&gt;分层培育&lt;/li&gt;&lt;li&gt;邀约与销售交接&lt;/li&gt;&lt;/ol&gt;\n  &lt;/section&gt;\n  &lt;section class=\&quot;scene-block\&quot; aria-label=\&quot;润府私域承接素材\&quot;&gt;&lt;h4&gt;润府 · 从咨询到社群承接&lt;/h4&gt;&lt;div class=\&quot;scene-evidence\&quot;&gt;\n      &lt;figure class=\&quot;decision-card\&quot;&gt;\n        &lt;button class=\&quot;decision-image action-evidence\&quot; type=\&quot;button\&quot; aria-label=\&quot;放大查看小红书 · 业主咨询\&quot;&gt;\n          &lt;img src=\&quot;assets/608efb18f90f026318de4df9.png\&quot; width=\&quot;975\&quot; height=\&quot;761\&quot; alt=\&quot;润府小红书笔记的客餐厅方案图，以及业主咨询 103 户型效果图的评论\&quot; loading=\&quot;lazy\&quot;&gt;\n          &lt;span&gt;放大查看&lt;/span&gt;\n        &lt;/button&gt;\n        &lt;figcaption&gt;小红书 · 业主咨询&lt;/figcaption&gt;\n      &lt;/figure&gt;\n      &lt;figure class=\&quot;decision-card\&quot;&gt;\n        &lt;button class=\&quot;decision-image action-evidence\&quot; type=\&quot;button\&quot; aria-label=\&quot;放大查看微信群 · 润府业主群承接\&quot;&gt;\n          &lt;img src=\&quot;assets/dd8c0d3b9a7c85a0637e2d21.png\&quot; width=\&quot;470\&quot; height=\&quot;521\&quot; alt=\&quot;楼盘微信群列表，包含润府设计分享群及润府设计分享二群\&quot; loading=\&quot;lazy\&quot;&gt;\n          &lt;span&gt;放大查看&lt;/span&gt;\n        &lt;/button&gt;\n        &lt;figcaption&gt;微信群 · 润府业主群承接&lt;/figcaption&gt;\n      &lt;/figure&gt;&lt;/div&gt;&lt;/section&gt;&lt;section class=\&quot;scene-block\&quot; aria-label=\&quot;其他楼盘项目\&quot;&gt;\n    &lt;h4&gt;其他楼盘项目&lt;/h4&gt;\n    &lt;ul class=\&quot;scene-projects\&quot;&gt;&lt;li&gt;大华紫樾府&lt;/li&gt;&lt;li&gt;静安华府&lt;/li&gt;&lt;li&gt;安高申陇院&lt;/li&gt;&lt;li&gt;中环桃源里&lt;/li&gt;&lt;/ul&gt;\n  &lt;/section&gt;\n&lt;/div&gt;\n&quot;,
+      sideT:&#x27;线索分层与跟进&#x27;,
+      side:[
+        [&#x27;A&#x27;,&#x27;预算明确&#x27;,&#x27;当周邀约样板间，销售同步跟进&#x27;],
+        [&#x27;B&#x27;,&#x27;正在比价&#x27;,&#x27;分享案例与工艺对比，邀约小型活动&#x27;],
+        [&#x27;C&#x27;,&#x27;初步了解&#x27;,&#x27;留在社群，持续分享内容&#x27;]
+      ]
+    },
+    {
+      panel:&quot;\n&lt;div class=\&quot;marketing-scene\&quot;&gt;\n  &lt;h3&gt;亲子活动 · 招募与现场交付&lt;/h3&gt;\n  &lt;section class=\&quot;scene-block\&quot; aria-label=\&quot;活动规模\&quot;&gt;\n    &lt;h4&gt;童创森邻亲子活动&lt;/h4&gt;\n    &lt;dl class=\&quot;scene-metrics scene-metrics-single\&quot;&gt;&lt;div&gt;&lt;dt&gt;人 / 场 · 单场活动规模&lt;/dt&gt;&lt;dd&gt;50–100&lt;/dd&gt;&lt;/div&gt;&lt;/dl&gt;\n  &lt;/section&gt;\n  &lt;section class=\&quot;scene-block\&quot; aria-label=\&quot;我的职责\&quot;&gt;\n    &lt;h4&gt;我的职责&lt;/h4&gt;\n    &lt;p&gt;&lt;strong&gt;负责从招募到现场交付。&lt;/strong&gt; 策划主题和体验流程，统筹报名、人员、物料及现场执行。活动后发布公众号回顾，在社群继续邀约。&lt;/p&gt;\n    &lt;ol class=\&quot;scene-steps\&quot;&gt;&lt;li&gt;小红书、公众号与社群招募&lt;/li&gt;&lt;li&gt;报名分组&lt;/li&gt;&lt;li&gt;现场交付&lt;/li&gt;&lt;li&gt;回顾与二次邀约&lt;/li&gt;&lt;/ol&gt;\n  &lt;/section&gt;\n  &lt;section class=\&quot;scene-block\&quot; aria-label=\&quot;小小点心师案例素材\&quot;&gt;\n    &lt;h4&gt;代表案例 · 小小点心师&lt;/h4&gt;\n    &lt;div class=\&quot;scene-evidence\&quot;&gt;\n\n    &lt;figure class=\&quot;decision-card\&quot;&gt;\n      &lt;button class=\&quot;decision-image action-evidence\&quot; type=\&quot;button\&quot; aria-label=\&quot;放大查看小小点心师招募海报\&quot;&gt;\n        &lt;img src=\&quot;assets/fb5b8cf1a1dc1819244c85b1.png\&quot; width=\&quot;770\&quot; height=\&quot;1089\&quot; alt=\&quot;小小点心师招募海报\&quot; loading=\&quot;lazy\&quot;&gt;\n        &lt;span&gt;放大查看&lt;/span&gt;\n      &lt;/button&gt;\n      &lt;figcaption&gt;小小点心师招募海报&lt;/figcaption&gt;\n    &lt;/figure&gt;\n\n    &lt;figure class=\&quot;decision-card\&quot;&gt;\n      &lt;button class=\&quot;decision-image action-evidence\&quot; type=\&quot;button\&quot; aria-label=\&quot;放大查看小小点心师活动现场\&quot;&gt;\n        &lt;img src=\&quot;assets/48d9562ac508a993effbeefe.jpg\&quot; width=\&quot;1080\&quot; height=\&quot;1440\&quot; alt=\&quot;小小点心师活动现场\&quot; loading=\&quot;lazy\&quot;&gt;\n        &lt;span&gt;放大查看&lt;/span&gt;\n      &lt;/button&gt;\n      &lt;figcaption&gt;小小点心师活动现场&lt;/figcaption&gt;\n    &lt;/figure&gt;\n\n    &lt;/div&gt;\n  &lt;/section&gt;\n&lt;/div&gt;\n&quot;,
+      sideT:&quot;活动类型&quot;,
+      side:[[&quot;&quot;, &quot;户外研学&quot;, &quot;面向亲子家庭&quot;], [&quot;&quot;, &quot;主题营地&quot;, &quot;策划主题与体验流程&quot;]]
+    },
+    {
+      panel:&quot;\n&lt;div class=\&quot;marketing-scene creator-case\&quot;&gt;\n  &lt;h3&gt;头条之星校园计划 · 创作者运营&lt;/h3&gt;\n  &lt;p class=\&quot;scene-employer\&quot;&gt;今日头条 · 创作者运营实习 · 2020.03–2020.07&lt;/p&gt;\n  &lt;section class=\&quot;scene-block\&quot; aria-label=\&quot;项目结果\&quot;&gt;\n    &lt;h4&gt;项目结果 · 话题页累计数据&lt;/h4&gt;\n    &lt;dl class=\&quot;scene-metrics scene-metrics-double\&quot;&gt;\n      &lt;div&gt;&lt;dt&gt;累计阅读量&lt;/dt&gt;&lt;dd&gt;22.7 亿&lt;/dd&gt;&lt;/div&gt;\n      &lt;div&gt;&lt;dt&gt;累计讨论数&lt;/dt&gt;&lt;dd&gt;25.3 万&lt;/dd&gt;&lt;/div&gt;\n    &lt;/dl&gt;\n  &lt;/section&gt;\n  &lt;section class=\&quot;scene-block\&quot; aria-label=\&quot;我的运营职责\&quot;&gt;\n    &lt;h4&gt;我的运营职责&lt;/h4&gt;\n    &lt;p&gt;&lt;strong&gt;参与校园创作者培养，负责所运营社群的日常活跃与反馈跟进。&lt;/strong&gt; 用固定栏目、每日话题和创作任务促进学员持续投稿，提供选题指引，把高频问题整理成问答，并跟进创作者诉求。&lt;/p&gt;\n    &lt;ol class=\&quot;scene-steps\&quot;&gt;&lt;li&gt;话题引导&lt;/li&gt;&lt;li&gt;任务促产&lt;/li&gt;&lt;li&gt;社群答疑&lt;/li&gt;&lt;li&gt;反馈跟进&lt;/li&gt;&lt;/ol&gt;\n  &lt;/section&gt;\n  &lt;section class=\&quot;scene-block\&quot; aria-label=\&quot;项目与学员素材\&quot;&gt;\n    &lt;h4&gt;话题数据与学员成果&lt;/h4&gt;\n    &lt;div class=\&quot;scene-evidence\&quot;&gt;\n    &lt;figure class=\&quot;decision-card\&quot;&gt;\n      &lt;button class=\&quot;decision-image action-evidence\&quot; type=\&quot;button\&quot; aria-label=\&quot;放大查看今日头条话题页\&quot;&gt;\n        &lt;img src=\&quot;assets/3b4b7a517f2759b69832dd4e.png\&quot; width=\&quot;1264\&quot; height=\&quot;738\&quot; alt=\&quot;头条之星校园计划话题页，显示 22.7 亿阅读和 25.3 万讨论\&quot; loading=\&quot;lazy\&quot;&gt;\n        &lt;span&gt;放大查看&lt;/span&gt;\n      &lt;/button&gt;\n      &lt;figcaption&gt;今日头条话题页&lt;/figcaption&gt;\n      &lt;a href=\&quot;https://weitoutiao.zjurl.cn/rogue/topic_share/?concern_id=1650070539142200\&quot; target=\&quot;_blank\&quot; rel=\&quot;noopener noreferrer\&quot;&gt;查看话题原页 &lt;span aria-hidden=\&quot;true\&quot;&gt;↗&lt;/span&gt;&lt;/a&gt;\n    &lt;/figure&gt;\n    &lt;figure class=\&quot;decision-card\&quot;&gt;\n      &lt;button class=\&quot;decision-image action-evidence\&quot; type=\&quot;button\&quot; aria-label=\&quot;放大查看学员成果示例\&quot;&gt;\n        &lt;img src=\&quot;assets/678063f20f5d6fdc87c4182a.png\&quot; width=\&quot;1136\&quot; height=\&quot;785\&quot; alt=\&quot;搜索结果中的学员分享，涉及训练营收获、创作经验及优秀学员证书\&quot; loading=\&quot;lazy\&quot;&gt;\n        &lt;span&gt;放大查看&lt;/span&gt;\n      &lt;/button&gt;\n      &lt;figcaption&gt;学员成果示例&lt;/figcaption&gt;\n      \n    &lt;/figure&gt;&lt;/div&gt;\n  &lt;/section&gt;\n&lt;/div&gt;&quot;,
+      sideT:&#x27;我负责的社群&#x27;,
+      side:[[&quot;&quot;, &quot;300+ 日活&quot;, &quot;所负责社群的日活跃人数&quot;], [&quot;&quot;, &quot;1,000+ 诉求&quot;, &quot;累计跟进并解决&quot;], [&quot;&quot;, &quot;其他参与项目&quot;, &quot;寻找最美劳动者&quot;]]
+    }
+  ];
+  var swmain=document.getElementById(&#x27;swmain&#x27;);
+  var swside=document.getElementById(&#x27;swside&#x27;);
+  var swbtns=[].slice.call(document.querySelectorAll(&#x27;#sw button&#x27;));
+  function showScen(i){
+    swbtns.forEach(function(b,k){b.classList.toggle(&#x27;on&#x27;,k===i);});
+    var p=SCEN[i],h=p.panel;
+    if(!h){
+      h=&#x27;&lt;h3&gt;&#x27;+p.name+&#x27;&lt;/h3&gt;&lt;div class=&quot;sub2&quot;&gt;&#x27;+p.sub+&#x27;&lt;/div&gt;&lt;dl&gt;&#x27;;
+      p.rows.forEach(function(r){h+=&#x27;&lt;dt&gt;&#x27;+r[0]+&#x27;&lt;/dt&gt;&lt;dd&gt;&#x27;+r[1]+&#x27;&lt;/dd&gt;&#x27;;});
+      h+=&#x27;&lt;/dl&gt;&lt;div class=&quot;swres&quot;&gt;&lt;span class=&quot;b&quot;&gt;&#x27;+p.big+&#x27;&lt;/span&gt;&lt;span class=&quot;c&quot;&gt;&#x27;+p.cap+&#x27;&lt;/span&gt;&lt;/div&gt;&#x27;;
+    }
+    swmain.innerHTML=h;
+    var sd=&#x27;&lt;h4&gt;&#x27;+p.sideT+&#x27;&lt;/h4&gt;&#x27;;
+    p.side.forEach(function(s){sd+=&#x27;&lt;div class=&quot;lv&quot;&gt;&lt;b&gt;&#x27;+s[0]+&#x27;&lt;/b&gt;&lt;span&gt;&lt;strong&gt;&#x27;+s[1]+&#x27;&lt;/strong&gt;&#x27;+s[2]+&#x27;&lt;/span&gt;&lt;/div&gt;&#x27;;});
+    swside.innerHTML=sd;
+  }
+  swbtns.forEach(function(b){b.addEventListener(&#x27;click&#x27;,function(){showScen(+b.dataset.p);});});
+  showScen(0);
+
+  /* 案例四拍 */
+  var bpills=[].slice.call(document.querySelectorAll(&#x27;.bpill&#x27;));
+  var blks=[].slice.call(document.querySelectorAll(&#x27;.blk&#x27;));
+  function setBeat(i,scroll){
+    bpills.forEach(function(b,k){b.classList.toggle(&#x27;on&#x27;,k===i);});
+    if(scroll &amp;&amp; blks[i]){blks[i].scrollIntoView({behavior:&#x27;smooth&#x27;,block:&#x27;start&#x27;});}
+  }
+  bpills.forEach(function(b){b.addEventListener(&#x27;click&#x27;,function(){setBeat(+b.dataset.b,true);});});
+  if(&#x27;IntersectionObserver&#x27; in window){
+    var ob2=new IntersectionObserver(function(es){
+      es.forEach(function(e){
+        if(e.isIntersecting){
+          var i=blks.indexOf(e.target);
+          if(i&gt;-1){bpills.forEach(function(b,k){b.classList.toggle(&#x27;on&#x27;,k===i);});}
+        }
+      });
+    },{rootMargin:&#x27;-30% 0px -60% 0px&#x27;,threshold:0});
+    blks.forEach(function(b){ob2.observe(b);});
+  }
+
+  /* 作品廊 */
+  var gal=document.getElementById(&#x27;gal&#x27;);
+  var featuredGallery=[&quot;&lt;article class=\&quot;gtile gallery-featured\&quot;&gt;\n      &lt;a class=\&quot;pic gallery-cover-link\&quot; href=\&quot;https://www.xiaohongshu.com/explore/67b87ea4000000000e006828?xsec_token=ABhwWSNiWP7Dg6mkybSTzgjbm0YMnNzBUmtE7TIGZpEvY=&amp;amp;xsec_source=pc_search\&quot; target=\&quot;_blank\&quot; rel=\&quot;noopener noreferrer\&quot; aria-label=\&quot;打开小红书图文内容创作代表作品\&quot; draggable=\&quot;false\&quot;&gt;&lt;img src=\&quot;assets/5b2e70fdbfbedc50f398b8ca.webp\&quot; width=\&quot;1080\&quot; height=\&quot;1440\&quot; alt=\&quot;\&quot; draggable=\&quot;false\&quot; loading=\&quot;lazy\&quot;&gt;&lt;/a&gt;\n      &lt;div class=\&quot;cap\&quot;&gt;&lt;b&gt;小红书图文内容创作&lt;/b&gt;&lt;em&gt;&lt;a class=\&quot;gallery-account-link\&quot; href=\&quot;https://www.xiaohongshu.com/user/profile/670a3f56000000001d0328a6?channel_type=web_note_detail_r10&amp;amp;parent_page_channel_type=web_profile_board&amp;amp;xsec_token=ABYpTOrHgttE8xN8A3WEy4WiSD4tgfh4RQ0WcZKuSWwtA=&amp;amp;xsec_source=pc_user\&quot; target=\&quot;_blank\&quot; rel=\&quot;noopener noreferrer\&quot; draggable=\&quot;false\&quot;&gt;小红书 · 上海玛格全案设计 &lt;span aria-hidden=\&quot;true\&quot;&gt;↗&lt;/span&gt;&lt;/a&gt;&lt;/em&gt;&lt;/div&gt;\n    &lt;/article&gt;&quot;, &quot;&lt;article class=\&quot;gtile gallery-featured\&quot;&gt;\n      &lt;a class=\&quot;pic gallery-cover-link\&quot; href=\&quot;https://weixin.qq.com/sph/Axmc6q3GAa\&quot; target=\&quot;_blank\&quot; rel=\&quot;noopener noreferrer\&quot; aria-label=\&quot;打开视频号内容代表作品\&quot; draggable=\&quot;false\&quot;&gt;&lt;img src=\&quot;assets/081f178f1eb66b61573c49e7.jpg\&quot; width=\&quot;540\&quot; height=\&quot;720\&quot; alt=\&quot;\&quot; draggable=\&quot;false\&quot; loading=\&quot;lazy\&quot;&gt;&lt;/a&gt;\n      &lt;div class=\&quot;cap\&quot;&gt;&lt;b&gt;视频号内容&lt;/b&gt;&lt;em&gt;&lt;a class=\&quot;gallery-account-link\&quot; href=\&quot;#gallery-wechat-account\&quot; aria-haspopup=\&quot;dialog\&quot; data-wechat-account draggable=\&quot;false\&quot;&gt;视频号 · 上海玛格精品定制 &lt;span aria-hidden=\&quot;true\&quot;&gt;↗&lt;/span&gt;&lt;/a&gt;&lt;/em&gt;&lt;/div&gt;\n    &lt;/article&gt;&quot;];
+  var galleryArtwork=[&quot;&lt;button type=\&quot;button\&quot; class=\&quot;gtile gallery-artwork action-evidence\&quot; aria-label=\&quot;放大查看社群日常图文\&quot;&gt;\n      &lt;span class=\&quot;pic\&quot;&gt;&lt;img src=\&quot;assets/7fbffe89270eed3f3f7d881a.png\&quot; width=\&quot;1701\&quot; height=\&quot;3402\&quot; alt=\&quot;华润润府 · 社群直播预告\&quot; draggable=\&quot;false\&quot; loading=\&quot;lazy\&quot;&gt;&lt;/span&gt;\n      &lt;span class=\&quot;cap\&quot;&gt;&lt;b&gt;社群日常图文&lt;/b&gt;&lt;em&gt;华润润府 · 社群直播预告&lt;/em&gt;&lt;/span&gt;\n    &lt;/button&gt;&quot;, &quot;&lt;button type=\&quot;button\&quot; class=\&quot;gtile gallery-artwork action-evidence\&quot; aria-label=\&quot;放大查看节日节点\&quot;&gt;\n      &lt;span class=\&quot;pic\&quot;&gt;&lt;img src=\&quot;assets/995cb960e50fcaeabf75d4aa.png\&quot; width=\&quot;574\&quot; height=\&quot;1070\&quot; alt=\&quot;玛格 20 周年庆 · 新年活动海报\&quot; draggable=\&quot;false\&quot; loading=\&quot;lazy\&quot;&gt;&lt;/span&gt;\n      &lt;span class=\&quot;cap\&quot;&gt;&lt;b&gt;节日节点&lt;/b&gt;&lt;em&gt;玛格 20 周年庆 · 新年活动海报&lt;/em&gt;&lt;/span&gt;\n    &lt;/button&gt;&quot;, &quot;&lt;button type=\&quot;button\&quot; class=\&quot;gtile gallery-artwork action-evidence\&quot; aria-label=\&quot;放大查看活动主视觉\&quot;&gt;\n      &lt;span class=\&quot;pic\&quot;&gt;&lt;img src=\&quot;assets/ede5996c0c6b310a7ffdb8b4.png\&quot; width=\&quot;1080\&quot; height=\&quot;1920\&quot; alt=\&quot;玛格与润府 · 邻里见面会\&quot; draggable=\&quot;false\&quot; loading=\&quot;lazy\&quot;&gt;&lt;/span&gt;\n      &lt;span class=\&quot;cap\&quot;&gt;&lt;b&gt;活动主视觉&lt;/b&gt;&lt;em&gt;玛格与润府 · 邻里见面会&lt;/em&gt;&lt;/span&gt;\n    &lt;/button&gt;&quot;, &quot;&lt;button type=\&quot;button\&quot; class=\&quot;gtile gallery-artwork action-evidence gallery-sample-room\&quot; aria-label=\&quot;放大查看样板房视觉打造\&quot;&gt;\n      &lt;span class=\&quot;pic\&quot;&gt;&lt;img src=\&quot;assets/932c19e43653367ddb050454.jpg\&quot; width=\&quot;1080\&quot; height=\&quot;1440\&quot; alt=\&quot;开工现场 · 品牌保护物料\&quot; draggable=\&quot;false\&quot; loading=\&quot;lazy\&quot;&gt;&lt;/span&gt;\n      &lt;span class=\&quot;cap\&quot;&gt;&lt;b&gt;样板房视觉打造&lt;/b&gt;&lt;em&gt;开工现场 · 品牌保护物料&lt;/em&gt;&lt;/span&gt;\n    &lt;/button&gt;&quot;, &quot;&lt;button type=\&quot;button\&quot; class=\&quot;gtile gallery-artwork action-evidence\&quot; aria-label=\&quot;放大查看线下物料设计\&quot;&gt;\n      &lt;span class=\&quot;pic\&quot;&gt;&lt;img src=\&quot;assets/35c300b1354c9b2a61333be4.png\&quot; width=\&quot;2268\&quot; height=\&quot;3402\&quot; alt=\&quot;到店打卡 · 活动规则与物料\&quot; draggable=\&quot;false\&quot; loading=\&quot;lazy\&quot;&gt;&lt;/span&gt;\n      &lt;span class=\&quot;cap\&quot;&gt;&lt;b&gt;线下物料设计&lt;/b&gt;&lt;em&gt;到店打卡 · 活动规则与物料&lt;/em&gt;&lt;/span&gt;\n    &lt;/button&gt;&quot;];
+  gal.innerHTML=featuredGallery.concat(galleryArtwork).join(&#x27;&#x27;);
+
+  // 拖动
+  var down=false,sx=0,sl=0;
+  gal.addEventListener(&#x27;pointerdown&#x27;,function(e){down=true;sx=e.clientX;sl=gal.scrollLeft;gal.style.cursor=&#x27;grabbing&#x27;;});
+  window.addEventListener(&#x27;pointerup&#x27;,function(){down=false;gal.style.cursor=&#x27;grab&#x27;;});
+  gal.addEventListener(&#x27;pointermove&#x27;,function(e){if(!down)return;gal.scrollLeft=sl-(e.clientX-sx);});
+
+  /* 展开细节 */
+  [].slice.call(document.querySelectorAll(&#x27;.toggle&#x27;)).forEach(function(b){
+    b.addEventListener(&#x27;click&#x27;,function(){
+      var m=document.getElementById(b.dataset.more);
+      var on=m.classList.toggle(&#x27;open&#x27;);
+      b.textContent=on?&#x27;收起&#x27;:&#x27;展开细节&#x27;;
+    });
+  });
+
+  /* 计数 */
+  function countUp(el){
+    var to=+el.dataset.to,cur=0,step=Math.max(1,Math.ceil(to/26));
+    var t=setInterval(function(){
+      cur+=step;
+      if(cur&gt;=to){cur=to;clearInterval(t);}
+      el.textContent=cur.toLocaleString();
+    },32);
+  }
+  if(&#x27;IntersectionObserver&#x27; in window){
+    var ob3=new IntersectionObserver(function(es){
+      es.forEach(function(e){if(e.isIntersecting){countUp(e.target);ob3.unobserve(e.target);}});
+    },{threshold:.6});
+    [].slice.call(document.querySelectorAll(&#x27;[data-to]&#x27;)).forEach(function(el){ob3.observe(el);});
+  }else{
+    [].slice.call(document.querySelectorAll(&#x27;[data-to]&#x27;)).forEach(function(el){el.textContent=el.dataset.to;});
+  }
+
+  /* 索引轨 */
+  var secs=[].slice.call(document.querySelectorAll(&#x27;section[id]&#x27;));
+  var labels={m:&#x27;02 方法&#x27;,c1:&#x27;03 案例&#x27;,c2:&#x27;04 私域&#x27;,ev:&#x27;05 图文&#x27;,ct:&#x27;06 联系&#x27;};
+  var rl=&#x27;&#x27;;
+  secs.forEach(function(s){rl+=&#x27;&lt;li&gt;&lt;a href=&quot;#&#x27;+s.id+&#x27;&quot; data-for=&quot;&#x27;+s.id+&#x27;&quot;&gt;&lt;i&gt;&lt;/i&gt;&#x27;+labels[s.id]+&#x27;&lt;/a&gt;&lt;/li&gt;&#x27;;});
+  document.getElementById(&#x27;railList&#x27;).innerHTML=rl;
+  var rlinks=[].slice.call(document.querySelectorAll(&#x27;#railList a&#x27;));
+  if(&#x27;IntersectionObserver&#x27; in window){
+    var ob4=new IntersectionObserver(function(es){
+      es.forEach(function(e){
+        if(e.isIntersecting){rlinks.forEach(function(a){a.classList.toggle(&#x27;on&#x27;,a.dataset.for===e.target.id);});}
+      });
+    },{rootMargin:&#x27;-40% 0px -55% 0px&#x27;,threshold:0});
+    secs.forEach(function(s){ob4.observe(s);});
+  }
+
+  /* 进度 &amp; 待补 */
+  var prog=document.getElementById(&#x27;prog&#x27;);
+  function onScroll(){
+    var h=document.documentElement.scrollHeight-window.innerHeight;
+    prog.style.width=((h&gt;0?window.scrollY/h:0)*100).toFixed(2)+&#x27;%&#x27;;
+  }
+  window.addEventListener(&#x27;scroll&#x27;,onScroll,{passive:true});onScroll();
+
+  var fab=document.getElementById(&#x27;fab&#x27;);
+  var toast=document.getElementById(&#x27;toast&#x27;),tt=null;
+  function say(m){toast.textContent=m;toast.classList.add(&#x27;on&#x27;);clearTimeout(tt);tt=setTimeout(function(){toast.classList.remove(&#x27;on&#x27;);},2600);}
+  fab.addEventListener(&#x27;click&#x27;,function(){
+    var on=document.body.classList.toggle(&#x27;phon&#x27;);
+    fab.lastChild.textContent=on?&#x27;已标出待补位 · 点此关闭&#x27;:&#x27;显示待补素材位&#x27;;
+    say(on?&#x27;虚线框出的位置都需要替换成真实素材&#x27;:&#x27;已关闭待补标记&#x27;);
+  });
+})();
+&lt;/script&gt;
+
+&lt;script&gt;
+for (const button of document.querySelectorAll(&#x27;.contact-copy&#x27;)) {
+  button.addEventListener(&#x27;click&#x27;, async () =&gt; {
+    const value = button.dataset.copy;
+    const status = document.querySelector(&#x27;.contact-status&#x27;);
+    try {
+      try {
+        await navigator.clipboard.writeText(value);
+      } catch {
+        const field = document.createElement(&#x27;textarea&#x27;);
+        field.value = value;
+        field.style.cssText = &#x27;position:fixed;left:0;top:0;opacity:0&#x27;;
+        document.body.append(field);
+        try {
+          field.select();
+          if (!document.execCommand(&#x27;copy&#x27;)) throw new Error(&#x27;Clipboard unavailable&#x27;);
+        } finally {
+          field.remove();
+          button.focus({preventScroll:true});
+        }
+      }
+      status.textContent = button.getAttribute(&#x27;aria-label&#x27;).replace(&#x27;复制&#x27;, &#x27;&#x27;) + &#x27;已复制&#x27;;
+    } catch {
+      status.textContent = &#x27;请手动复制：&#x27; + value;
+    }
+  });
+}
+&lt;/script&gt;
+&lt;dialog class=&quot;action-preview&quot; aria-label=&quot;案例素材大图&quot;&gt;
+  &lt;form method=&quot;dialog&quot;&gt;&lt;strong&gt;案例素材&lt;/strong&gt;&lt;button class=&quot;btn&quot; autofocus&gt;&lt;span aria-hidden=&quot;true&quot;&gt;× &lt;/span&gt;关闭&lt;/button&gt;&lt;/form&gt;
+  &lt;img alt=&quot;&quot;&gt;
+&lt;/dialog&gt;
+&lt;script&gt;
+const actionPreview = document.querySelector(&#x27;.action-preview&#x27;);
+document.addEventListener(&#x27;click&#x27;, event =&gt; {
+  const trigger = event.target.closest(&#x27;.action-evidence&#x27;);
+  if (!trigger) return;
+  const source = trigger.querySelector(&#x27;img&#x27;);
+  const target = actionPreview.querySelector(&#x27;img&#x27;);
+  target.alt = source.alt;
+  target.src = source.src;
+  actionPreview.showModal();
+});
+&lt;/script&gt;
+
+&lt;script&gt;
+const actionGrid = document.querySelector(&#x27;.acts&#x27;);
+const actionCards = Array.from(actionGrid.querySelectorAll(&#x27;.act&#x27;));
+const actionRail = document.createElement(&#x27;div&#x27;);
+actionRail.className = &#x27;actions-rail&#x27;;
+actionRail.setAttribute(&#x27;role&#x27;, &#x27;group&#x27;);
+actionRail.setAttribute(&#x27;aria-label&#x27;, &#x27;五个动作&#x27;);
+const actionButtons = actionCards.map((card, index) =&gt; {
+  card.id = &#x27;case-action-&#x27; + (index + 1);
+  const button = document.createElement(&#x27;button&#x27;);
+  button.type = &#x27;button&#x27;;
+  button.setAttribute(&#x27;aria-controls&#x27;, card.id);
+  const number = document.createElement(&#x27;span&#x27;);
+  number.setAttribute(&#x27;aria-hidden&#x27;, &#x27;true&#x27;);
+  number.textContent = String(index + 1).padStart(2, &#x27;0&#x27;);
+  button.append(number, card.querySelector(&#x27;.tx b&#x27;).textContent);
+  button.addEventListener(&#x27;click&#x27;, () =&gt; showAction(index));
+  actionRail.append(button);
+  return button;
+});
+function showAction(index) {
+  actionCards.forEach((card, current) =&gt; {
+    card.hidden = current !== index;
+    actionButtons[current].setAttribute(&#x27;aria-pressed&#x27;, String(current === index));
+  });
+}
+actionGrid.prepend(actionRail);
+actionGrid.classList.add(&#x27;actions-ready&#x27;);
+showAction(0);
+&lt;/script&gt;
+
+&lt;dialog class=&quot;action-preview gallery-account-dialog&quot; id=&quot;gallery-wechat-account&quot; aria-label=&quot;视频号账号&quot;&gt;
+  &lt;form method=&quot;dialog&quot;&gt;&lt;strong&gt;上海玛格精品定制&lt;/strong&gt;&lt;button class=&quot;btn&quot; autofocus&gt;× 关闭&lt;/button&gt;&lt;/form&gt;
+  &lt;p&gt;在微信的「视频号」里搜索 &lt;strong&gt;上海玛格精品定制&lt;/strong&gt;，进入账号主页。&lt;/p&gt;
+&lt;/dialog&gt;
+&lt;script&gt;
+document.getElementById(&#x27;gal&#x27;).addEventListener(&#x27;click&#x27;, event =&gt; {
+  if (!event.target.closest(&#x27;[data-wechat-account]&#x27;)) return;
+  event.preventDefault();
+  document.getElementById(&#x27;gallery-wechat-account&#x27;).showModal();
+});
+&lt;/script&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+"></iframe><script>
+{
+  const frame = document.querySelector('.interactive-portfolio-frame');
+  const base = document.createElement('base');
+  base.href = new URL('.', window.location.href).href;
+  frame.srcdoc = frame.dataset.srcdoc.replace('<base href="about:srcdoc">', base.outerHTML);
+  frame.removeAttribute('data-srcdoc');
+}
+</script>
+</section>
+
+
+<div class="sec" aria-labelledby="portfolio-case-index">
+<style>
+.portfolio-case-index {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.portfolio-case-links {display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+.portfolio-content-link {display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 16px;margin-top:18px}
+@media(max-width:640px){.portfolio-case-index {grid-template-columns:1fr}}
+</style>
+<h2 id="portfolio-case-index">案例与内容作品</h2>
+<div class="portfolio-case-index">
+  <article class="card" id="ch-community">
+    <div class="body">
+      <h3>润府社区营销</h3>
+      <p>负责社区触达、社群承接与需求整理，协同销售跟进。项目成交额 <strong>300 万+</strong>。</p>
+      <a class="btn" href="#portfolio-runfu">查看润府案例</a>
+    </div>
+  </article>
+  <article class="card" id="ch-event">
+    <div class="body">
+      <h3>线下活动策划与交付</h3>
+      <p>负责邻里见面会的活动框架，以及亲子活动的招募与现场交付。亲子活动单场约 50–100 人。</p>
+      <div class="portfolio-case-links">
+        <a class="btn" href="#spring">邻里见面会</a>
+        <a class="btn" href="#spring-parenting">亲子活动</a>
+      </div>
+    </div>
+  </article>
+</div>
+<div class="portfolio-content-link">
+  <a href="#works">查看内容作品 →</a><span>视频号、小红书与公众号</span>
+</div>
+</div>
+</section>
+
+<!-- 润府详情 -->
+<section class="page" id="p-runfu" data-cta>
+<span class="eyebrow">Case 01 ｜ 社区营销</span><h1>润府社区营销</h1>
+<p class="lead">从社区触达到销售跟进</p>
+<h2>项目背景与我的职责</h2>
+<p>面向楼盘业主开展全屋定制品牌的社区营销。我参与社区触达、社群运营、视频号直播、问卷、需求整理和销售交接。</p>
+<h2 style="margin-top:32px">展开主线</h2>
+<div class="flow"><span>社区触达</span><em>→</em><span>社群承接</span><em>→</em><span>直播、问卷与基础沟通</span><em>→</em><span>需求整理</span><em>→</em><span>销售跟进</span></div>
+<h2 style="margin-top:32px">具体动作</h2>
+<p>通过问卷和日常沟通，整理业主对价格、设计师水平等方面的共性关注，把基础信息交给销售继续跟进。</p>
+<a class="btn" href="#portfolio" data-a="ch-community">返回作品集</a>
+</section>
+
+<!-- 详情 -->
+<section class="page" id="p-spring" data-cta>
+<style>
+.neighbor-plan {margin:32px 0 24px}
+.neighbor-materials {display:grid;grid-template-columns:minmax(0,1.9fr) minmax(0,1fr);gap:16px;margin:16px 0 24px}
+.neighbor-materials figure {margin:0;border:1px solid #d9d0c6;border-radius:12px;overflow:hidden;background:#f6f3ef}
+.neighbor-materials a {display:flex;align-items:center;justify-content:center;aspect-ratio:1.22;background:#f6f3ef}
+@media(min-width:621px){
+  .neighbor-materials figure {display:flex;flex-direction:column}
+  .neighbor-materials figure:last-child a {flex:1;aspect-ratio:auto;position:relative}
+  .neighbor-materials figure:last-child img {position:absolute;inset:0}
+}
+@media(max-width:620px){
+  .neighbor-materials figure:last-child a {aspect-ratio:9/16;max-width:360px;margin-inline:auto}
+}
+.neighbor-materials img {width:100%;height:100%;object-fit:contain}
+.neighbor-materials figcaption {padding:12px 14px;background:#fff}
+@media(max-width:620px){.neighbor-materials {grid-template-columns:1fr}}
+</style>
+<style>
+.event-story{--field:#163c34;--paper:#f2f4ed;--ink-story:#1d302b;color:var(--ink-story)}
+.event-story h1,.event-story h2{font-family:"Noto Serif SC","Songti SC",SimSun,serif;line-height:1.16}
+.event-story h1{font-size:clamp(46px,8vw,94px);margin:10px 0 18px}
+.event-story h2{font-size:clamp(29px,4.5vw,50px);margin:0 0 14px}
+.event-story p{margin:0 0 14px;max-width:33em}
+.event-story figure{margin:0;min-width:0}
+.event-story img{display:block;width:100%}
+.event-story figcaption{padding:8px 0;font-size:14px}
+.event-story .event-opening{position:relative;background:var(--field);color:white;display:grid;align-items:end;min-height:clamp(380px,57vw,630px);isolation:isolate}
+.event-opening>img,.event-opening::after{position:absolute;inset:0;width:100%;height:100%}
+.event-opening>img{object-fit:cover;object-position:center 61%;z-index:-2}
+.event-opening::after{content:"";background:linear-gradient(0deg,rgba(8,22,17,.92),transparent 82%);z-index:-1}
+.event-opening>div{padding:clamp(22px,6vw,70px)}
+.event-opening h1{color:white}
+.event-story .event-spread{display:grid;grid-template-columns:1.35fr 1fr;align-items:center;gap:clamp(24px,5vw,64px);padding:clamp(24px,5vw,64px);background:var(--paper)}
+.event-story .event-plan{padding:clamp(24px,5vw,56px) 0}
+.event-plan dl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;padding:0;margin:22px 0}
+.event-plan dl div{border-top:2px solid var(--field);padding-top:10px}
+.event-plan dt{font-weight:700}
+.event-plan dd{margin:5px 0 0}
+.event-story .event-poster img{max-height:500px;object-fit:contain}
+.event-story .event-photos{display:grid;grid-template-columns:1.45fr 1fr;gap:12px}
+.event-photos img{height:clamp(200px,37vw,430px);object-fit:cover;object-position:center 49%}
+.event-story .event-field{padding:clamp(24px,5vw,55px) 0}
+.event-story .event-nav{display:flex;flex-wrap:wrap;gap:18px;margin-top:12px}
+@media(max-width:650px){.event-story .event-spread,.event-story .event-photos,.event-plan dl{grid-template-columns:1fr}.event-opening>img{object-position:center 60%}}
+</style>
+<article class="event-story" aria-labelledby="event-story-title">
+<header class="event-opening">
+<img src="assets/c78807c6e2d83cdab453e488.jpg" alt="暮色下的草坪营地，天幕与串灯沿草坪展开">
+<div><h1 id="event-story-title">邻里见面会</h1><p>我负责搭建活动框架，将入场、邻里交流和家装咨询安排进同一场户外聚会。</p></div>
+</header>
+<section class="event-plan">
+<h2>把邻里聚会排成一条动线</h2>
+<p>在 1876 新视觉创意园，先让邻居见面、坐下来聊，再给有装修问题的业主留出咨询时间。</p>
+<dl><div><dt>活动前</dt><dd>社群报名，分享赏樱攻略。</dd></div><div><dt>活动当天</dt><dd>签到、烧烤和邻里互动，穿插同楼盘案例分享与设计师咨询。</dd></div><div><dt>活动后</dt><dd>方案安排在 48 小时内发送案例集，并跟进明确的装修需求。</dd></div></dl>
+<a href="neighbor-event-plan.pptx" download>下载完整策划方案 PPT</a>
+</section>
+<section class="event-spread">
+<div><h2>一张海报交代怎么来</h2><p>邀请函把时间、场地和入群入口放在同一张图上，业主可以直接查看活动安排。</p></div>
+<figure class="event-poster"><a href="neighbor-event-poster.png" target="_blank" rel="noopener"><img src="neighbor-event-poster.png" alt="邻里见面会活动邀请海报" loading="lazy"></a><figcaption>活动邀请函，点击查看原图</figcaption></figure>
+</section>
+<section class="event-field">
+<h2>邻居怎么聊起来</h2>
+<div class="event-photos">
+<figure><img src="assets/e733fb9c7f2be1f70b7bd2ad.jpg" alt="参与者围坐在户外长桌旁交流" loading="lazy"><figcaption>邻里围桌交流</figcaption></figure>
+<figure><img src="assets/24fa699555acd31430160805.jpg" alt="现场布置的邻里见面会打卡装置" loading="lazy"><figcaption>现场打卡装置</figcaption></figure>
+</div>
+<nav class="event-nav" aria-label="继续浏览案例"><a href="neighbor-event-collage.svg" target="_blank" rel="noopener">查看现场四宫格</a><a href="#spring-parenting">继续看亲子活动</a><a href="#spring-details">查看详细策划</a><a href="#portfolio">返回作品集</a></nav>
+</section>
+</article>
+<details id="neighbor-case-details" style="margin:20px 0 32px"><summary>展开完整策划细节</summary><div style="padding-top:16px"><h2>我的职责</h2><p>负责搭建整场活动框架。</p>
+<h2 style="margin-top:32px">策划思路</h2>
+<p>结合活动目标、场地条件和参与者需求，思考邻里如何到场、参与和交流，以及品牌如何自然地进入体验。</p>
+<h2 style="margin-top:32px">项目推进</h2>
+<div class="flow"><span>活动目标</span><em>→</em><span>策划框架</span><em>→</em><span>筹备</span><em>→</em><span>现场落地</span></div>
+<p>用社群报名和顾村公园赏樱攻略预热，在 1876 新视觉创意园安排签到、烧烤和邻里互动，并穿插同楼盘案例分享与设计师一对一咨询。</p><p>方案安排在活动后 48 小时内发送案例集，并跟进有明确装修需求的业主。</p></div></details>
+<section id="parenting-case" class="parenting-case" aria-labelledby="parenting-title">
+<style>
+.case-jump {display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 28px}
+.parenting-case {margin:44px 0 28px;padding-top:30px;border-top:1px solid #d9d0c6;scroll-margin-top:80px}
+.parenting-case .parenting-media {grid-template-columns:minmax(0,1.7fr) minmax(0,1fr)}
+.parenting-case .parenting-media figure {display:flex;flex-direction:column}
+.parenting-case .parenting-media figure a {flex:1;min-height:300px;position:relative;aspect-ratio:auto}
+.parenting-case .parenting-media img {position:absolute;inset:0}
+@media(max-width:620px){
+  .parenting-case .parenting-media {grid-template-columns:1fr}
+  .parenting-case .parenting-media figure a {min-height:0;aspect-ratio:4/3}
+}
+</style>
+<span class="eyebrow">童创森邻 ｜ 活动策划</span>
+<h2 id="parenting-title">亲子活动 · 招募与现场交付</h2>
+<p class="lead">以「小小点心师」职业体验为例</p>
+<h3>项目目标</h3>
+<p>面向亲子家庭，通过多渠道招募推动报名和到场，让孩子参与点心制作，体验职业主题活动。</p>
+<h3>我的职责</h3>
+<p>负责活动主题与体验流程策划，统筹渠道招募、报名分组、人员物料和现场执行。</p>
+<h3>关键动作</h3>
+<div class="flow"><span>小红书、公众号与社群招募</span><em>→</em><span>报名确认与分组</span><em>→</em><span>亲子体验与现场交付</span><em>→</em><span>公众号回顾与社群二次邀约</span></div>
+<h3>项目结果</h3>
+<p>童创森邻亲子活动单场规模约 <strong>50–100 人</strong>，涵盖户外研学与主题营地等活动。</p>
+<style>
+.parenting-case .parenting-gallery {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.parenting-case figure {margin:0;border:1px solid #d9d0c6;border-radius:12px;overflow:hidden;background:#f6f3ef}
+.parenting-gallery a {display:block;aspect-ratio:1/1.85}
+.parenting-gallery img,.parenting-photos img {display:block;width:100%;height:100%;object-fit:contain}
+.parenting-case figcaption {padding:12px 14px;background:white}
+.parenting-case .parenting-photos {display:grid;grid-template-columns:1.15fr 1fr;gap:14px;margin-bottom:24px}
+.parenting-photos a {display:block;aspect-ratio:1.45}
+.parenting-case .parenting-links {display:flex;flex-wrap:wrap;gap:8px}
+@media(max-width:760px){.parenting-case .parenting-gallery {grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.parenting-case .parenting-photos {grid-template-columns:1fr}}
+</style>
+<h3>现场执行 · 小小点心师</h3>
+<p>社群公告提前同步签到时间与体验流程。现场依次安排汤包制作、后厨参观和成品品尝。</p>
+<div class="parenting-photos">
+  <figure><a href="parenting-food-grid.png" target="_blank" rel="noopener"><img src="parenting-food-grid.png" alt="点心制作过程与成品四宫格" loading="lazy"></a><figcaption>动手制作与成品</figcaption></figure>
+  <figure><a href="parenting-kitchen.jpg" target="_blank" rel="noopener"><img src="parenting-kitchen.jpg" alt="厨师带领孩子参观后厨" loading="lazy"></a><figcaption>后厨参观与讲解</figcaption></figure>
+</div>
+<h3>活动海报</h3>
+<div class="parenting-gallery">
+  <figure><a href="parenting-poster.png" target="_blank" rel="noopener"><img src="parenting-poster.png" alt="小小点心师招募海报" loading="lazy"></a><figcaption>职业体验 · 小小点心师</figcaption></figure>
+  <figure><a href="parenting-stem.jpg" target="_blank" rel="noopener"><img src="parenting-stem.jpg" alt="交大 3D 打印科创一日研学营海报" loading="lazy"></a><figcaption>科创研学 · 交大 3D 打印一日营</figcaption></figure>
+  <figure><a href="parenting-opera.png" target="_blank" rel="noopener"><img src="parenting-opera.png" alt="中秋悟空主题京剧亲子活动海报" loading="lazy"></a><figcaption>传统文化 · 中秋悟空京剧体验</figcaption></figure>
+  <figure><a href="parenting-radio.png" target="_blank" rel="noopener"><img src="parenting-radio.png" alt="SMG 小小广播人半日营海报" loading="lazy"></a><figcaption>职业体验 · SMG 小小广播人</figcaption></figure>
+</div>
+<h3>公众号文章</h3>
+<div class="parenting-links">
+  <a class="btn" href="https://mp.weixin.qq.com/s/WeDBWaNDLQ9GUQ3_5pmeOA" target="_blank" rel="noopener">小小点心师 ↗</a>
+  <a class="btn" href="https://mp.weixin.qq.com/s/RPmSRIf5I2usXQg5BeUn9A" target="_blank" rel="noopener">交大 3D 打印研学 ↗</a>
+  <a class="btn" href="https://mp.weixin.qq.com/s/lLRBJSLX5AmUSrXiBeyc-w" target="_blank" rel="noopener">9 月活动预览 ↗</a>
+  <a class="btn" href="https://mp.weixin.qq.com/s/fBWT1uuPwqSW1CnWJ0p4hA" target="_blank" rel="noopener">更多活动原文 ↗</a>
+</div>
+</section>
+<a class="btn" href="#portfolio" data-a="ch-event">返回作品集</a>
+</section>
+
+
+<section class="page" id="p-capabilities"><style>@scope (#p-capabilities) {
+ .capability-nav{display:flex;flex-wrap:wrap;gap:10px 18px;margin:0 0 24px}
+ .capability-nav a{color:var(--acc)}
+ .board{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+ .board>section{display:grid;grid-template-rows:subgrid;grid-row:span 4;row-gap:12px;min-width:0;padding:clamp(16px,2.5vw,28px);border-top:2px solid #234d40;background:#f5f6ef;scroll-margin-top:110px}
+ .board h2,.board p{margin:0}
+ .media{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+ figure{margin:0;min-width:0}
+ figure a{display:block}
+ figure img{display:block;width:100%;height:clamp(105px,14vw,192px);object-fit:contain;background:#fff}
+ .panel-content img{object-fit:cover}
+ figcaption{margin-top:7px;font-size:13px;line-height:1.4}
+ .board footer{margin:0;padding:10px 0 0;border:0;border-top:1px solid #cdd5c8;background:transparent;text-align:left}
+ .board footer:empty{visibility:hidden}
+ .board footer a{display:inline-block;margin-right:12px}
+ @media(max-width:720px){.board{grid-template-columns:minmax(0,1fr)}.board>section{grid-row:auto;grid-template-rows:auto}.board footer:empty{display:none}figure img{height:clamp(95px,27vw,175px)}}
+}@scope (#p-capabilities) {
+ .board{gap:20px}
+ .board>section,.board>section:nth-child(2),.board>section:nth-child(3){background:#fcfcf7;border-top:2px solid #234d40}
+ .board h2{font-family:"Noto Serif SC","Songti SC",SimSun,serif;font-size:clamp(23px,2.7vw,36px);line-height:1.2;color:#193e34}
+ .board>section>p{color:#526359}
+ .media{--tile-height:clamp(210px,23vw,270px);gap:10px;align-items:start}
+ figure img{height:var(--tile-height);background:#f0f2eb}
+ figcaption{color:#344f43;font-size:13px}
+ :is(.panel-private,.panel-events) .media{grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);grid-template-rows:repeat(2,minmax(0,1fr));height:calc(var(--tile-height) + 26px)}
+ :is(.panel-private,.panel-events) figure:first-child{grid-row:1 / span 2}
+ :is(.panel-private,.panel-events) figure:nth-child(n+2) img{height:calc((var(--tile-height) - 34px) / 2)}
+ .panel-events figure:first-child img{object-fit:cover}
+ .board footer a{color:#225243}
+ @media(max-width:420px){.media{--tile-height:180px;gap:7px}.board>section{padding:14px}figcaption{font-size:12px}}
+}
+</style><h1>能力展板</h1><nav class="capability-nav" aria-label="能力展板目录"><a href="#capabilities-private">社区与私域</a><a href="#capabilities-events">线下活动</a><a href="#capabilities-content">内容运营</a><a href="#capabilities-visual">视觉物料</a><a href="#skills">工具与技能</a></nav><div class="board"><section id="cap-private" class="panel-private"><h2>社区营销与私域转化</h2><p>承接小红书咨询，将业主需求整理后交给销售跟进。</p><div class="media"><figure><a href="#portfolio-runfu"><img src="assets/608efb18f90f026318de4df9.png" alt="小红书业主咨询" loading="lazy"></a><figcaption>小红书业主咨询</figcaption></figure><figure><a href="#portfolio-runfu"><img src="assets/dd8c0d3b9a7c85a0637e2d21.png" alt="业主群承接" loading="lazy"></a><figcaption>业主群承接</figcaption></figure><figure><a href="#portfolio-runfu"><img src="assets/cb7ed6aa8dea47d65cef10b0.png" alt="表单后台" loading="lazy"></a><figcaption>表单后台</figcaption></figure></div><footer><strong>润府项目成交额 300 万+</strong><br><a href="#portfolio-runfu">查看完整案例</a></footer></section>
+<section id="cap-events" class="panel-events"><h2>线下活动策划与交付</h2><p>搭建邻里见面会的活动框架，统筹亲子活动招募与现场执行。</p><div class="media"><figure><a href="#spring"><img src="neighbor-event-collage.svg" alt="邻里见面会现场" loading="lazy"></a><figcaption>邻里见面会现场</figcaption></figure><figure><a href="#spring"><img src="neighbor-event-poster.png" alt="邻里见面会邀请函" loading="lazy"></a><figcaption>邻里见面会邀请函</figcaption></figure><figure><a href="#spring-parenting"><img src="parenting-poster.png" alt="亲子活动招募" loading="lazy"></a><figcaption>亲子活动招募</figcaption></figure></div><footer><a href="#spring">邻里见面会</a><a href="#spring-parenting">亲子活动</a></footer></section>
+<section id="cap-content" class="panel-content"><h2>内容策划与账号运营</h2><p>围绕儿童房、户型和收纳问题做选题。</p><div class="media"><figure><a href="#works"><img src="assets/5b2e70fdbfbedc50f398b8ca.webp" alt="8㎡儿童房" loading="lazy"></a><figcaption>8㎡儿童房</figcaption></figure><figure><a href="#works"><img src="xhs-runfu-cover.png" alt="润府实景" loading="lazy"></a><figcaption>润府实景</figcaption></figure><figure><a href="#works"><img src="xhs-wardrobe-cover.png" alt="4㎡衣帽间" loading="lazy"></a><figcaption>4㎡衣帽间</figcaption></figure></div><footer><a href="#works">查看小红书、公众号与视频号作品</a></footer></section>
+<section id="cap-visual"><h2>视觉物料与内容制作</h2><p>把活动主题、报名入口和参与方式做成可发布的物料。</p><div class="media"><figure><a href="#spring"><img src="neighbor-event-poster.png" alt="邀请业主到场" loading="lazy"></a><figcaption>邀请业主到场</figcaption></figure><figure><a href="#portfolio"><img src="assets/995cb960e50fcaeabf75d4aa.png" alt="发布节日活动信息" loading="lazy"></a><figcaption>发布节日活动信息</figcaption></figure><figure><a href="#portfolio"><img src="assets/35c300b1354c9b2a61333be4.png" alt="说明参与规则" loading="lazy"></a><figcaption>说明参与规则</figcaption></figure></div><footer></footer></section></div></section>
+<section class="page work-gallery" id="p-works" data-cta>
+  <h1>内容作品</h1>
+  <div class="work-groups">
+    <section class="work-group" aria-labelledby="video-works">
+      <h2 id="video-works">视频作品</h2>
+      <div class="work-grid">
+        <article class="work-tile work-tile--video">
+      <div class="work-cover work-cover--photo">
+        <img src="assets/319cb3c534057c68e6c64d59.jpg" width="540" height="720" alt="花艺沙龙的鲜花活动海报" loading="lazy">
+      </div>
+      <div class="work-details">
+        <h3>高定·启新｜客户 DIY 花艺沙龙</h3>
+        <p>视频号 · 上海玛格精品定制</p>
+        <a href="https://weixin.qq.com/sph/AzFe9C8e3G" aria-label="观看视频：高定·启新｜客户 DIY 花艺沙龙">观看视频<span aria-hidden="true"> ↗</span></a>
+      </div>
+    </article><article class="work-tile work-tile--video">
+      <div class="work-cover work-cover--photo">
+        <img src="assets/b15db25bf3a109d8167fa15e.jpg" width="540" height="720" alt="邻里见面会的场地图与活动封面" loading="lazy">
+      </div>
+      <div class="work-details">
+        <h3>邻里见面会</h3>
+        <p>视频号 · 上海玛格精品定制</p>
+        <a href="https://weixin.qq.com/sph/AxT3GbUWMY" aria-label="观看视频：邻里见面会">观看视频<span aria-hidden="true"> ↗</span></a>
+      </div>
+    </article><article class="work-tile work-tile--video">
+      <div class="work-cover work-cover--photo">
+        <img src="assets/d20fe182fd98445d27924416.jpg" width="540" height="720" alt="润府装修现场的工地巡检视频封面" loading="lazy">
+      </div>
+      <div class="work-details">
+        <h3>润府工地巡检</h3>
+        <p>视频号 · 上海玛格精品定制</p>
+        <a href="https://weixin.qq.com/sph/AgJRf3jtc2" aria-label="观看视频：润府工地巡检">观看视频<span aria-hidden="true"> ↗</span></a>
+      </div>
+    </article>
+      </div>
+    </section>
+    <section class="work-group" aria-labelledby="article-works"><h2 id="article-works">图文内容</h2><h3>小红书作品</h3><div class="work-grid"><article class="work-tile work-tile--article"><a class="work-cover work-cover--photo" href="https://www.xiaohongshu.com/explore/67b87ea4000000000e006828?xsec_token=ABhwWSNiWP7Dg6mkybSTzgjbm0YMnNzBUmtE7TIGZpEvY=&amp;xsec_source=pc_search" target="_blank" rel="noopener noreferrer" aria-label="阅读原文：8㎡儿童房这样装，美观又实用" style="display:block"><img src="assets/5b2e70fdbfbedc50f398b8ca.webp" alt="8㎡儿童房这样装，美观又实用" loading="lazy"></a><div class="work-details"><h4>8㎡儿童房这样装，美观又实用</h4><p>小红书 · 上海玛格全案设计</p><a href="https://www.xiaohongshu.com/explore/67b87ea4000000000e006828?xsec_token=ABhwWSNiWP7Dg6mkybSTzgjbm0YMnNzBUmtE7TIGZpEvY=&amp;xsec_source=pc_search" target="_blank" rel="noopener noreferrer">阅读原文 <span aria-hidden="true">↗</span></a></div></article>
+<article class="work-tile work-tile--article"><a class="work-cover work-cover--photo" href="https://www.xiaohongshu.com/discovery/item/68956cd9000000000500af58?app_platform=ios&amp;app_version=9.57&amp;share_from_user_hidden=true&amp;xsec_source=app_share&amp;type=normal&amp;xsec_token=CB61mEorlodvaAmAAcQ-5ZnXGyHzTu2GXC344WCmkuDE8=&amp;author_share=1&amp;commentAnchorType=1&amp;xhsshare=WeixinSession&amp;shareRedId=ODdIQTdKNDs2NzUyOTgwNjY1OTk0Oj9N&amp;apptime=1796813558&amp;share_id=4f2c17f88f544c55a6abe6b0a77624a5&amp;track_code=A1xNsN1RVen" target="_blank" rel="noopener noreferrer" aria-label="阅读原文：华润润府 146㎡｜海派轻奢风" style="display:block"><img src="xhs-runfu-cover.png" alt="华润润府 146㎡｜海派轻奢风" width="1080" height="1440" loading="lazy"></a><div class="work-details"><h4>华润润府 146㎡｜海派轻奢风</h4><p>小红书 · 上海玛格精品定制1号店</p><a href="https://www.xiaohongshu.com/discovery/item/68956cd9000000000500af58?app_platform=ios&amp;app_version=9.57&amp;share_from_user_hidden=true&amp;xsec_source=app_share&amp;type=normal&amp;xsec_token=CB61mEorlodvaAmAAcQ-5ZnXGyHzTu2GXC344WCmkuDE8=&amp;author_share=1&amp;commentAnchorType=1&amp;xhsshare=WeixinSession&amp;shareRedId=ODdIQTdKNDs2NzUyOTgwNjY1OTk0Oj9N&amp;apptime=1796813558&amp;share_id=4f2c17f88f544c55a6abe6b0a77624a5&amp;track_code=A1xNsN1RVen" target="_blank" rel="noopener noreferrer">阅读原文 <span aria-hidden="true">↗</span></a></div></article>
+<article class="work-tile work-tile--article"><a class="work-cover work-cover--photo" href="https://www.xiaohongshu.com/explore/67b31acb000000001801980f?xsec_token=ABi3OVwG_UI3gqzG-N3oejAYmBEiDl75DZ7ee6pXViTHY=&amp;xsec_source=pc_search" target="_blank" rel="noopener noreferrer" aria-label="阅读原文：小户型实现衣帽间自由，4㎡衣帽间附尺寸" style="display:block"><img src="xhs-wardrobe-cover.png" alt="小户型实现衣帽间自由，4㎡衣帽间附尺寸" width="1080" height="1440" loading="lazy"></a><div class="work-details"><h4>小户型实现衣帽间自由，4㎡衣帽间附尺寸</h4><p>小红书 · 上海玛格全案设计</p><a href="https://www.xiaohongshu.com/explore/67b31acb000000001801980f?xsec_token=ABi3OVwG_UI3gqzG-N3oejAYmBEiDl75DZ7ee6pXViTHY=&amp;xsec_source=pc_search" target="_blank" rel="noopener noreferrer">阅读原文 <span aria-hidden="true">↗</span></a></div></article></div><h3 style="margin-top:28px">公众号作品</h3>
+      <div class="work-grid">
+        <article class="work-tile work-tile--article">
+      <div class="work-cover work-cover--photo">
+        <img src="assets/fb5b8cf1a1dc1819244c85b1.png" width="770" height="1089" alt="九月活动预览中的亲子职业体验海报" loading="lazy">
+      </div>
+      <div class="work-details">
+        <h3>9月活动预览</h3>
+        <p>微信公众号 · 童创森邻</p>
+        <a href="https://mp.weixin.qq.com/s/lLRBJSLX5AmUSrXiBeyc-w?scene=1" aria-label="阅读原文：9月活动预览">阅读原文<span aria-hidden="true"> ↗</span></a>
+      </div>
+    </article><article class="work-tile work-tile--article">
+      <div class="work-cover work-cover--photo">
+        <img src="assets/1d8e478f6a487f38d9135af5.jpg" width="1080" height="1620" alt="交大 3D 打印科创一日研学营海报" loading="lazy">
+      </div>
+      <div class="work-details">
+        <h3>交大 3D 打印科创一日研学营</h3>
+        <p>微信公众号 · 童创森邻</p>
+        <a href="https://mp.weixin.qq.com/s/RPmSRIf5I2usXQg5BeUn9A?scene=1&amp;click_id=1655505578" aria-label="阅读原文：交大 3D 打印科创一日研学营">阅读原文<span aria-hidden="true"> ↗</span></a>
+      </div>
+    </article><article class="work-tile work-tile--article">
+      <div class="work-cover work-cover--photo">
+        <img src="assets/48d9562ac508a993effbeefe.jpg" width="1080" height="1440" alt="小小点心师活动现场的孩子制作点心" loading="lazy">
+      </div>
+      <div class="work-details">
+        <h3>「蔡先生」小小点心师职业体验</h3>
+        <p>微信公众号 · 童创森邻</p>
+        <a href="https://mp.weixin.qq.com/s/WeDBWaNDLQ9GUQ3_5pmeOA" aria-label="阅读原文：「蔡先生」小小点心师职业体验">阅读原文<span aria-hidden="true"> ↗</span></a>
+      </div>
+    </article>
+      </div>
+    </section></div>
+</section>
+
+<!-- 联系 -->
+<section class="page" id="p-contact">
+<span class="eyebrow">Contact</span><h1 style="font-size:clamp(30px,5vw,44px);margin:10px 0 24px">联系张雅倩</h1>
+<div class="ct"><div>
+<p style="margin:0 0 6px"><span class="lab">所在城市</span>　上海</p>
+<p style="margin:0 0 24px"><span class="lab">求职方向</span>　品牌市场／品牌专员 ｜ SAE／客户执行</p>
+<a class="btn fill" href="mailto:1985854816@qq.com">发送邮件</a><a class="btn" href="#portfolio">查看作品集</a>
+</div><div class="r">
+<div class="cr"><span class="lb"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 6.5 8.5 7 8.5-7"/></svg>邮箱</span><a href="mailto:1985854816@qq.com">1985854816@qq.com</a></div>
+<div class="cr"><span class="lb"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>电话</span><a href="tel:+8617590197096">175 9019 7096</a></div>
+<div class="cr"><span class="lb"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.5 4C5.9 4 3 6.4 3 9.4c0 1.7.9 3.2 2.4 4.2L4.8 16l2.6-1.3c.7.2 1.4.3 2.1.3"/><path d="M21 14c0-2.6-2.5-4.7-5.5-4.7S10 11.4 10 14s2.5 4.7 5.5 4.7c.6 0 1.2-.1 1.7-.3l2.3 1.5-.6-2.2c1.3-.8 2.1-2.2 2.1-3.7z"/><path d="M7 8.5h.01M12 8.5h.01M14 13.5h.01M17 13.5h.01"/></svg>微信</span><div class="wxr"><span class="wx" id="wx">zyq526199</span><button class="cp" id="cp" type="button">复制</button></div><p class="note" id="wxh" hidden style="margin:8px 0 0">当前环境无法自动复制，请选中微信号后手动复制。</p></div>
+</div></div>
+</section>
+</main>
+<footer><div class="wrap">张雅倩｜求职作品集</div></footer>
+
+<script>
+(function(){
+var pages=["home","experience","skills","capabilities","portfolio","runfu","spring","works","contact"];
+var navOf={runfu:"portfolio",spring:"portfolio"};
+var pend=null;
+function route(){
+  var h=(location.hash||"").slice(1),a=null;
+  const portfolioDestinations = {
+    "xiaohongshu-notes": "#xhs-works-title",
+    "portfolio-runfu": "#c1 .sechd h2",
+    "portfolio-parenting": "#sw"
+  };
+  const destinationHash = h;
+  const destination = portfolioDestinations[h];
+  if (destination) h = "portfolio";
+  if (h === "spring-parenting") h = "spring";
+  if (h === "spring-details") { h = "spring"; pend = "neighbor-case-details"; document.getElementById(pend).open = true; }
+  const capabilitySection = /^capabilities-(private|events|content|visual)$/.exec(h);
+  if (capabilitySection) { h = "capabilities"; pend = "cap-" + capabilitySection[1]; }
+  a=pend;pend=null;if(!a)a={experience:"home-exp",skills:"home-skills"}[h]||null;
+  if (destinationHash === "spring-parenting") a = "parenting-case";
+  if(pages.indexOf(h)<0)h="home";
+  document.querySelectorAll(".page").forEach(function(p){p.classList.toggle("on",p.id==="p-"+(h==="experience"||h==="skills"?"home":h))});
+  document.querySelectorAll("#nav a").forEach(function(l){
+    if(l.dataset.p===(navOf[h]||h))l.setAttribute("aria-current","page");else l.removeAttribute("aria-current")});
+  document.title={home:"张雅倩",experience:"工作经历",skills:"技能",capabilities:"能力展板",portfolio:"作品集",runfu:"润府社区营销",spring:"邻里见面会",works:"内容作品",contact:"欢迎聊聊"}[h]+"｜求职作品集（预览版）";
+  var el=a&&document.getElementById(a);
+  if(el)el.scrollIntoView();else window.scrollTo(0,0);
+  if (destination) {
+    const preview = document.querySelector('.interactive-portfolio-frame');
+    function revealDestination() {
+      if (location.hash !== '#' + destinationHash) return;
+      const inner = preview.contentDocument;
+      const target = inner?.querySelector(destination);
+      if (!target) return;
+      if (destinationHash === 'portfolio-parenting') {
+        inner.querySelector('#sw button[data-p="1"]')?.click();
+      }
+      target.scrollIntoView({block:'start', behavior:'instant'});
+      preview.scrollIntoView({block:'start', behavior:'instant'});
+      const focus = destinationHash === 'portfolio-parenting' ? target.querySelector('button[data-p="1"]') : target;
+      if (focus) {
+        if (focus.tabIndex < 0) focus.tabIndex = -1;
+        focus.focus({preventScroll:true});
+      }
+    }
+    if (preview.contentDocument?.readyState === 'complete') {
+      requestAnimationFrame(revealDestination);
+    } else {
+      preview.addEventListener('load', revealDestination, {once:true});
+    }
+  }
+}
+document.querySelectorAll(".page[data-cta]").forEach(function(p){
+  var d=document.createElement("div");d.className="cta";
+  d.innerHTML='<span class="eyebrow">Contact</span><h2>联系我</h2><p class="lead">上海 ｜ 品牌市场 / 客户执行 / 活动与运营方向。欢迎聊聊。</p><a class="btn fill" href="#contact">前往联系页</a>';
+  p.appendChild(d)});
+
+document.addEventListener("click",function(e){
+  var l=e.target.closest("a[data-a]");if(!l)return;
+  pend=l.dataset.a;
+  if((location.hash||"#home")===l.getAttribute("href")){e.preventDefault();var el=document.getElementById(pend);pend=null;if(el)el.scrollIntoView()}
+});
+var cp=document.getElementById("cp");
+if(cp){var wx=document.getElementById("wx"),wh=document.getElementById("wxh"),tm;
+function done(ok){cp.textContent=ok?"已复制":"请手动复制";wh.hidden=ok;clearTimeout(tm);tm=setTimeout(function(){cp.textContent="复制"},2000)}
+function fb(){try{var r=document.createRange();r.selectNodeContents(wx);var g=getSelection();g.removeAllRanges();g.addRange(r);done(document.execCommand("copy"))}catch(e){done(false)}}
+cp.addEventListener("click",function(){if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText("zyq526199").then(function(){done(true)},fb)}else fb()})}
+window.addEventListener("hashchange",route);route();
+})();
+</script>
+</body>
+</html>
