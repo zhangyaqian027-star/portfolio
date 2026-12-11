@@ -410,19 +410,25 @@ a:focus-visible,button:focus-visible{outline:1px solid var(--acc);outline-offset
 .home-project:first-child{grid-row:span 2}
 .home-project img,.home-project::after{position:absolute;inset:0;width:100%;height:100%;z-index:-1}
 .home-project img{object-fit:cover;object-position:center 56%;z-index:-2}
-.home-project:first-child img{object-view-box:inset(0 0 50% 0);object-position:center}
+.home-project:first-child img{object-position:center}
 .home-project::after{content:"";background:linear-gradient(0deg,rgba(7,24,19,.94),transparent 74%)}
 .home-project>div{padding:clamp(13px,2.3vw,26px)}
 .home-project h3{font-size:clamp(21px,3vw,36px);line-height:1.2;color:white;margin:0}
 .home-project span{display:block;color:white;font-size:14px;margin-top:4px}
 .home-project:focus-visible{outline-offset:-5px}
 .home-project-links{display:flex;gap:10px 22px;flex-wrap:wrap;margin-bottom:28px}
-@media(max-width:640px){.home-projects{grid-template-columns:minmax(0,1fr)}.home-project:first-child{grid-row:auto;min-height:270px}.home-project{min-height:190px}}
+@media(max-width:640px){
+  .home-projects{gap:7px;margin:12px 0 18px;grid-auto-rows:minmax(clamp(106px,29vw,160px),auto)}
+  .home-project{min-height:0}
+  .home-project>div{padding:8px}
+  .home-project h3{font-size:clamp(14px,3.8vw,22px)}
+  .home-project span{font-size:clamp(11px,2.9vw,14px);line-height:1.4}
+}
 </style>
 <div class="home-profile"><div><h1>张雅倩</h1><p>社区营销 · 私域运营 · 活动策划</p><p>上海 ｜ 品牌市场／品牌专员 ｜ SAE／客户执行</p></div><img src="portfolio-portrait-transparent.png" alt="张雅倩的证件照" width="1086" height="1448"></div>
 <h2 id="home-work">精选项目与作品</h2>
 <div class="home-projects">
-<a class="home-project" href="#portfolio-runfu"><img src="xhs-runfu-cover.png" alt="" width="1080" height="1440"><div><h3>润府社区营销</h3><span>从业主咨询到销售跟进 · 项目成交额 300 万+</span></div></a>
+<a class="home-project" href="#portfolio-runfu"><img src="home-runfu-cover.jpg" alt="" width="1080" height="720"><div><h3>润府社区营销</h3><span>从业主咨询到销售跟进 · 项目成交额 300 万+</span></div></a>
 <a class="home-project" href="#spring"><img src="assets/c78807c6e2d83cdab453e488.jpg" alt="" loading="lazy"><div><h3>邻里见面会</h3><span>活动策划与现场记录</span></div></a>
 <a class="home-project" href="#spring-parenting"><img src="parenting-kitchen.jpg" alt="" loading="lazy"><div><h3>亲子职业体验</h3><span>活动招募与现场执行</span></div></a>
 </div>
