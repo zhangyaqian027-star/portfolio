@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>张雅倩｜求职作品集（预览版）</title>
+<title>张雅倩｜求职作品集</title>
 <style>
 html{scroll-padding-top:env(safe-area-inset-top,0px)}
 *{box-sizing:border-box}
@@ -392,7 +392,7 @@ a:focus-visible,button:focus-visible{outline:1px solid var(--acc);outline-offset
 </head>
 <body>
 <header><div class="wrap">
-<a class="brand" href="#home">张雅倩<small>PORTFOLIO ｜ PREVIEW</small></a>
+<a class="brand" href="#home">张雅倩<small>PORTFOLIO</small></a>
 <nav id="nav" aria-label="主导航">
 <a href="#home" data-p="home">首页</a><a href="#experience" data-p="experience">工作经历</a><a href="#capabilities" data-p="capabilities">能力展板</a><a href="#portfolio" data-p="portfolio">作品集</a><a href="#works" data-p="works">内容作品</a><a href="#contact" data-p="contact">联系</a>
 </nav></div></header>
@@ -1939,7 +1939,7 @@ function route(){
   document.querySelectorAll(".page").forEach(function(p){p.classList.toggle("on",p.id==="p-"+(h==="experience"||h==="skills"?"home":h))});
   document.querySelectorAll("#nav a").forEach(function(l){
     if(l.dataset.p===(navOf[h]||h))l.setAttribute("aria-current","page");else l.removeAttribute("aria-current")});
-  document.title={home:"张雅倩",experience:"工作经历",skills:"技能",capabilities:"能力展板",portfolio:"作品集",runfu:"润府社区营销",spring:"邻里见面会",works:"内容作品",contact:"欢迎聊聊"}[h]+"｜求职作品集（预览版）";
+  document.title={home:"张雅倩",experience:"工作经历",skills:"技能",capabilities:"能力展板",portfolio:"作品集",runfu:"润府社区营销",spring:"邻里见面会",works:"内容作品",contact:"欢迎聊聊"}[h]+"｜求职作品集";
   var el=a&&document.getElementById(a);
   function reveal(target) {
     const headerBottom = document.querySelector('body > header').getBoundingClientRect().bottom;
